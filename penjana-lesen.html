@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d1320">
+<title>Penjana lesen Murai</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root { --bg: #f3f5f9; --card: #fff; --ink: #131a26; --muted: #5d6878; --line: #dde2ea; --accent: #0a5fbf; --good: #14833b; --bad: #c0271e; --soft: #e8f0fb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1320; --card: #161e2e; --ink: #e9eef6; --muted: #98a4b8; --line: #27324a; --accent: #5aa7ff; --good: #48c774; --bad: #ff6b61; --soft: #1b2a44; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 16px 14px 48px; display: grid; gap: 14px; }
+  h1 { font-size: 22px; margin: 6px 0 0; }
+  h2 { font-size: 16px; margin: 0 0 10px; }
+  p { margin: 0 0 10px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  label { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin: 10px 0 4px; }
+  input[type=text], input[type=password], input[type=tel], textarea {
+    width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: inherit;
+  }
+  textarea { min-height: 120px; resize: vertical; }
+  .mono { font-family: ui-monospace, Consolas, Menlo, monospace; letter-spacing: 0.03em; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+  @media (max-width: 460px) { .grid2 { grid-template-columns: 1fr; } }
+  button, a.btn {
+    appearance: none; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink);
+    padding: 10px 14px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block;
+  }
+  button.primary, a.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  @media (prefers-color-scheme: dark) { button.primary, a.btn.primary { color: #06101f; } }
+  button:disabled, a.btn[aria-disabled=true] { opacity: 0.45; pointer-events: none; }
+  .key { font-size: clamp(15px, 5.1vw, 22px); white-space: nowrap; font-weight: 700; padding: 14px 6px; text-align: center; background: var(--soft); border-radius: 12px; user-select: all; }
+  .state { font-weight: 600; }
+  .state.good { color: var(--good); } .state.bad { color: var(--bad); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+  td button { padding: 3px 9px; font-size: 13px; }
+  .scroll { overflow-x: auto; }
+  details summary { cursor: pointer; font-weight: 600; }
+  #toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-weight: 600; opacity: 0; transition: opacity 0.2s; pointer-events: none; max-width: 90vw; }
+  #toast.on { opacity: 1; }
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <h1>Penjana lesen Murai</h1>
+    <p class="muted">Untuk penjual sahaja. Semua pengiraan berlaku dalam pelayar ini; rahsia dan rekod jualan tidak dihantar ke mana-mana.</p>
+  </div>
+
+  <details class="card" id="secret-card">
+    <summary>1. Rahsia penjual <span class="state" id="secret-state"></span></summary>
+    <p class="muted" style="margin-top:10px">Tampal kandungan fail rahsia pelayan Murai Net (fail yang diberi kepada <span class="mono">--secret-file</span>). Ia mesti sama tepat dengan yang digunakan pelayan, jika tidak kunci akan ditolak.</p>
+    <label for="secret">Rahsia</label>
+    <input type="password" id="secret" class="mono" autocomplete="off" spellcheck="false">
+    <label style="display:flex;gap:8px;align-items:center;font-weight:400"><input type="checkbox" id="secret-hex"> Rahsia ditampal sebagai heks (untuk fail rahsia bukan teks: <span class="mono">xxd -p fail | tr -d '\n'</span>)</label>
+    <label style="display:flex;gap:8px;align-items:center;font-weight:400"><input type="checkbox" id="secret-keep" checked> Ingat rahsia dalam pelayar ini</label>
+    <div class="row"><button class="primary" id="secret-save">Guna rahsia ini</button><button id="secret-forget">Lupakan rahsia</button></div>
+    <p class="muted" style="margin-top:10px">Cap jari rahsia: <b class="mono" id="secret-print">-</b>. Cap jari yang sama pada telefon dan komputer bermakna rahsianya sama.</p>
+  </details>
+
+  <div class="card">
+    <h2>2. Mesej pembeli</h2>
+    <p class="muted">Salin mesej WhatsApp pembeli dan tampal di sini. ID peranti, tanda panggilan dan pautan peranti diambil secara automatik.</p>
+    <textarea id="message" placeholder="Salam, saya ingin membeli lesen Murai (RM50)...&#10;ID peranti: A1B2-C3D4-E5F6&#10;Tanda panggilan: 9M2XXX"></textarea>
+    <div class="row"><button id="paste">Tampal dari papan klip</button><button id="clear">Kosongkan</button></div>
+    <div class="grid2">
+      <div><label for="uid">ID peranti (12 aksara heks)</label><input type="text" id="uid" class="mono" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="A1B2-C3D4-E5F6"></div>
+      <div><label for="callsign">Tanda panggilan</label><input type="text" id="callsign" class="mono" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false"></div>
+      <div><label for="link">Pautan peranti (pilihan)</label><input type="text" id="link" class="mono" autocomplete="off" spellcheck="false" placeholder="http://192.168.1.50"></div>
+      <div><label for="phone">No. WhatsApp pembeli (pilihan)</label><input type="tel" id="phone" class="mono" autocomplete="off" placeholder="60123456789"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>3. Kunci lesen</h2>
+    <div class="key mono" id="key">-</div>
+    <p class="state" id="key-state" style="margin-top:8px"></p>
+    <div class="row">
+      <button class="primary" id="copy-reply" disabled>Salin balasan</button>
+      <a class="btn" id="whatsapp" aria-disabled="true" target="_blank" rel="noopener">Balas di WhatsApp</a>
+      <button id="copy-key" disabled>Salin kunci sahaja</button>
+      <button id="record" disabled>Rekod jualan</button>
+    </div>
+    <label for="reply">Balasan kepada pembeli</label>
+    <textarea id="reply" readonly></textarea>
+  </div>
+
+  <div class="card">
+    <h2>Rekod jualan <span class="muted" id="sales-total"></span></h2>
+    <div class="scroll"><table><thead><tr><th>Tarikh</th><th>Tanda panggilan</th><th>ID peranti</th><th>RM</th><th></th></tr></thead><tbody id="sales"></tbody></table></div>
+    <div class="row"><button id="export">Eksport CSV</button></div>
+    <p class="muted" style="margin-top:10px">Rekod disimpan dalam pelayar ini sahaja. Kunci tidak disimpan: ia boleh dijana semula daripada ID peranti bila-bila masa.</p>
+  </div>
+</main>
+<div id="toast"></div>
+
+<script id="core">
+// Teras penjana: tiada DOM, supaya boleh diuji terhadap murai_net_server.py (derive_license / format_key).
+// kunci = base32(HMAC-SHA256(rahsia, "MURAI-LIC1:" + UID heks huruf besar))[:20]
+var MuraiLicence = (function () {
+  "use strict";
+  var K = [
+    0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3,
+    0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174, 0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+    0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967, 0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13,
+    0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85, 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+    0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3, 0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208,
+    0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2
+  ];
+
+  function sha256(bytes) {
+    var state = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+    var length = bytes.length;
+    var padded = new Uint8Array(((length + 9 + 63) >> 6) << 6);
+    padded.set(bytes);
+    padded[length] = 0x80;
+    var view = new DataView(padded.buffer);
+    view.setUint32(padded.length - 8, Math.floor(length / 0x20000000));
+    view.setUint32(padded.length - 4, (length << 3) >>> 0);
+    var w = new Uint32Array(64);
+    for (var offset = 0; offset < padded.length; offset += 64) {
+      var i;
+      for (i = 0; i < 16; i++) {
+        w[i] = view.getUint32(offset + i * 4);
+      }
+      for (i = 16; i < 64; i++) {
+        var x = w[i - 15];
+        var y = w[i - 2];
+        var s0 = ((x >>> 7) | (x << 25)) ^ ((x >>> 18) | (x << 14)) ^ (x >>> 3);
+        var s1 = ((y >>> 17) | (y << 15)) ^ ((y >>> 19) | (y << 13)) ^ (y >>> 10);
+        w[i] = (w[i - 16] + s0 + w[i - 7] + s1) >>> 0;
+      }
+      var a = state[0], b = state[1], c = state[2], d = state[3], e = state[4], f = state[5], g = state[6], h = state[7];
+      for (i = 0; i < 64; i++) {
+        var e1 = ((e >>> 6) | (e << 26)) ^ ((e >>> 11) | (e << 21)) ^ ((e >>> 25) | (e << 7));
+        var t1 = (h + e1 + ((e & f) ^ (~e & g)) + K[i] + w[i]) >>> 0;
+        var a0 = ((a >>> 2) | (a << 30)) ^ ((a >>> 13) | (a << 19)) ^ ((a >>> 22) | (a << 10));
+        var t2 = (a0 + ((a & b) ^ (a & c) ^ (b & c))) >>> 0;
+        h = g; g = f; f = e; e = (d + t1) >>> 0; d = c; c = b; b = a; a = (t1 + t2) >>> 0;
+      }
+      state[0] = (state[0] + a) >>> 0; state[1] = (state[1] + b) >>> 0; state[2] = (state[2] + c) >>> 0; state[3] = (state[3] + d) >>> 0;
+      state[4] = (state[4] + e) >>> 0; state[5] = (state[5] + f) >>> 0; state[6] = (state[6] + g) >>> 0; state[7] = (state[7] + h) >>> 0;
+    }
+    var out = new Uint8Array(32);
+    var outView = new DataView(out.buffer);
+    for (var index = 0; index < 8; index++) {
+      outView.setUint32(index * 4, state[index]);
+    }
+    return out;
+  }
+
+  function hmacSha256(key, message) {
+    var block = new Uint8Array(64);
+    block.set(key.length > 64 ? sha256(key) : key);
+    var inner = new Uint8Array(64 + message.length);
+    var outer = new Uint8Array(64 + 32);
+    for (var index = 0; index < 64; index++) {
+      inner[index] = block[index] ^ 0x36;
+      outer[index] = block[index] ^ 0x5c;
+    }
+    inner.set(message, 64);
+    outer.set(sha256(inner), 64);
+    return sha256(outer);
+  }
+
+  function utf8(text) {
+    return new TextEncoder().encode(text);
+  }
+
+  function base32(bytes) {
+    var alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567";
+    var out = "";
+    var bits = 0;
+    var value = 0;
+    for (var index = 0; index < bytes.length; index++) {
+      value = (value << 8) | bytes[index];
+      bits += 8;
+      while (bits >= 5) {
+        out += alphabet[(value >>> (bits - 5)) & 31];
+        bits -= 5;
+      }
+      value &= (1 << bits) - 1;
+    }
+    return out;
+  }
+
+  function hex(bytes) {
+    var out = "";
+    for (var index = 0; index < bytes.length; index++) {
+      out += (bytes[index] < 16 ? "0" : "") + bytes[index].toString(16);
+    }
+    return out;
+  }
+
+  // Rahsia seperti yang dibaca pelayan: bait fail, ruang putih di hujung dan pangkal dibuang.
+  function secretBytes(text, isHex) {
+    var trimmed = String(text || "").trim();
+    if (!isHex) {
+      return utf8(trimmed);
+    }
+    var digits = trimmed.replace(/\s+/g, "");
+    if (digits.length === 0 || digits.length % 2 !== 0 || /[^0-9a-fA-F]/.test(digits)) {
+      return null;
+    }
+    var bytes = new Uint8Array(digits.length / 2);
+    for (var index = 0; index < bytes.length; index++) {
+      bytes[index] = parseInt(digits.substr(index * 2, 2), 16);
+    }
+    return bytes;
+  }
+
+  // ID peranti: 12 digit heks (dengan atau tanpa sempang/ruang). Pulang "" jika tidak sah.
+  function cleanUid(text) {
+    var digits = String(text || "").toUpperCase().replace(/[\s:-]/g, "");
+    return /^[0-9A-F]{12}$/.test(digits) ? digits : "";
+  }
+
+  function groups(text) {
+    return text.replace(/(.{4})(?=.)/g, "$1-");
+  }
+
+  function deriveKey(secret, uid) {
+    return base32(hmacSha256(secret, utf8("MURAI-LIC1:" + uid))).slice(0, 20);
+  }
+
+  function fingerprint(secret) {
+    return hex(sha256(utf8("murai-penjana:" + hex(sha256(secret))))).slice(0, 8).toUpperCase();
+  }
+
+  // Ambil butiran daripada mesej pembeli (Bahasa Melayu atau Inggeris; label boleh hilang).
+  function parseMessage(text) {
+    var message = String(text || "");
+    var result = { uid: "", callsign: "", link: "" };
+    var labelled = /(?:ID\s*peranti|Device\s*ID|UID)\s*[:=]?\s*([0-9A-Fa-f][0-9A-Fa-f :-]{10,18}[0-9A-Fa-f])/i.exec(message);
+    if (labelled) {
+      result.uid = cleanUid(labelled[1]);
+    }
+    if (!result.uid) {
+      var loose = /(?:^|[^0-9A-Za-z])([0-9A-Fa-f]{4}[- ]?[0-9A-Fa-f]{4}[- ]?[0-9A-Fa-f]{4})(?![0-9A-Za-z])/.exec(message);
+      if (loose) {
+        result.uid = cleanUid(loose[1]);
+      }
+    }
+    var callsign = /(?:Tanda\s*panggilan|Callsign|Call\s*sign)\s*[:=]?\s*([A-Za-z0-9/-]{3,10})/i.exec(message);
+    if (callsign && callsign[1] !== "-") {
+      result.callsign = callsign[1].toUpperCase();
+    }
+    var link = /(https?:\/\/[^\s<>"']+)/i.exec(message);
+    if (link) {
+      result.link = link[1].replace(/[#?].*$/, "").replace(/[\/.,;)]+$/, "");
+    }
+    return result;
+  }
+
+  function replyText(details) {
+    var key = groups(details.key);
+    var rows = [
+      "Terima kasih! Ini kunci lesen Murai" + (details.callsign ? " untuk " + details.callsign : "") + " (ID peranti " + groups(details.uid) + "):",
+      "",
+      key,
+      ""
+    ];
+    if (details.link) {
+      rows.push("Cara aktifkan: buka pautan ini pada telefon atau komputer yang berada pada Wi-Fi yang sama dengan Murai:");
+      rows.push(details.link + "/#lesen=" + key);
+      rows.push("");
+      rows.push("Atau buka web Murai > Sistem > kad Lesen, taip kunci itu dan tekan Aktifkan.");
+    } else {
+      rows.push("Cara aktifkan: buka web Murai > Sistem > kad Lesen, taip kunci itu dan tekan Aktifkan.");
+    }
+    rows.push("Murai perlu ada internet semasa pengaktifan. Kunci ini hanya untuk peranti ini; simpan mesej ini.");
+    return rows.join("\n");
+  }
+
+  return {
+    sha256: sha256, hmacSha256: hmacSha256, utf8: utf8, base32: base32, hex: hex, secretBytes: secretBytes, cleanUid: cleanUid,
+    groups: groups, deriveKey: deriveKey, fingerprint: fingerprint, parseMessage: parseMessage, replyText: replyText
+  };
+})();
+if (typeof module !== "undefined") {
+  module.exports = MuraiLicence;
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+  var L = MuraiLicence;
+  var PRICE = 50;
+  var SECRET_STORE = "murai-penjana-rahsia";
+  var SALES_STORE = "murai-penjana-jualan";
+  var secret = null;
+  var current = null;
+
+  function $(selector) {
+    return document.querySelector(selector);
+  }
+
+  function toast(text) {
+    var box = $("#toast");
+    box.textContent = text;
+    box.classList.add("on");
+    clearTimeout(toast.timer);
+    toast.timer = setTimeout(function () {
+      box.classList.remove("on");
+    }, 2200);
+  }
+
+  function store(name, value) {
+    try {
+      if (value === null) {
+        localStorage.removeItem(name);
+      } else {
+        localStorage.setItem(name, JSON.stringify(value));
+      }
+    } catch (error) {
+      toast("Pelayar ini tidak membenarkan simpanan");
+    }
+  }
+
+  function load(name, fallback) {
+    try {
+      var text = localStorage.getItem(name);
+      return text ? JSON.parse(text) : fallback;
+    } catch (error) {
+      return fallback;
+    }
+  }
+
+  async function copy(text, done) {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch (error) {
+      var area = $("#reply");
+      var previous = area.value;
+      area.value = text;
+      area.removeAttribute("readonly");
+      area.select();
+      document.execCommand("copy");
+      area.setAttribute("readonly", "");
+      area.value = previous;
+    }
+    toast(done);
+  }
+
+  function showSecret() {
+    var state = $("#secret-state");
+    state.textContent = secret ? " - sedia" : " - belum ditetapkan";
+    state.className = "state " + (secret ? "good" : "bad");
+    $("#secret-print").textContent = secret ? L.fingerprint(secret) : "-";
+    if (!secret) {
+      $("#secret-card").open = true;
+    }
+  }
+
+  function useSecret(text, isHex, keep) {
+    var bytes = L.secretBytes(text, isHex);
+    if (!bytes || bytes.length === 0) {
+      toast(isHex ? "Heks tidak sah" : "Rahsia kosong");
+      return false;
+    }
+    secret = bytes;
+    store(SECRET_STORE, keep ? { text: String(text).trim(), hex: isHex } : null);
+    showSecret();
+    update();
+    return true;
+  }
+
+  function update() {
+    var uid = L.cleanUid($("#uid").value);
+    var state = $("#key-state");
+    current = null;
+    if (!secret) {
+      state.textContent = "Tetapkan rahsia penjual dahulu (bahagian 1).";
+      state.className = "state bad";
+    } else if (!uid) {
+      state.textContent = $("#uid").value.trim() ? "ID peranti mesti 12 aksara heks (0-9, A-F)." : "Tampal mesej pembeli atau taip ID peranti.";
+      state.className = "state" + ($("#uid").value.trim() ? " bad" : "");
+    } else {
+      current = {
+        uid: uid,
+        callsign: $("#callsign").value.trim().toUpperCase(),
+        link: $("#link").value.trim().replace(/[#?].*$/, "").replace(/\/+$/, ""),
+        key: L.deriveKey(secret, uid)
+      };
+      state.textContent = "Kunci untuk ID peranti " + L.groups(uid) + ".";
+      state.className = "state good";
+    }
+    $("#key").textContent = current ? L.groups(current.key) : "-";
+    $("#reply").value = current ? L.replyText(current) : "";
+    var phone = $("#phone").value.replace(/\D/g, "").replace(/^0/, "60");
+    var link = $("#whatsapp");
+    if (current) {
+      link.href = "https://wa.me/" + phone + "?text=" + encodeURIComponent($("#reply").value);
+      link.removeAttribute("aria-disabled");
+    } else {
+      link.removeAttribute("href");
+      link.setAttribute("aria-disabled", "true");
+    }
+    $("#copy-reply").disabled = $("#copy-key").disabled = $("#record").disabled = !current;
+  }
+
+  function readMessage() {
+    var found = L.parseMessage($("#message").value);
+    $("#uid").value = found.uid ? L.groups(found.uid) : "";
+    $("#callsign").value = found.callsign;
+    $("#link").value = found.link;
+    update();
+  }
+
+  function sales() {
+    return load(SALES_STORE, []);
+  }
+
+  function showSales() {
+    var list = sales();
+    var body = $("#sales");
+    body.textContent = "";
+    list.slice().reverse().forEach(function (sale) {
+      var row = document.createElement("tr");
+      [sale.date.replace("T", " ").slice(0, 16), sale.callsign || "-", L.groups(sale.uid), String(sale.amount)].forEach(function (value, column) {
+        var cell = document.createElement("td");
+        cell.textContent = value;
+        if (column === 2) {
+          cell.className = "mono";
+        }
+        row.appendChild(cell);
+      });
+      var actions = document.createElement("td");
+      var open = document.createElement("button");
+      open.textContent = "Kunci";
+      open.onclick = function () {
+        $("#message").value = "";
+        $("#uid").value = L.groups(sale.uid);
+        $("#callsign").value = sale.callsign || "";
+        $("#link").value = sale.link || "";
+        $("#phone").value = sale.phone || "";
+        update();
+        window.scrollTo(0, 0);
+      };
+      var remove = document.createElement("button");
+      remove.textContent = "Padam";
+      remove.onclick = function () {
+        if (confirm("Padam rekod " + (sale.callsign || L.groups(sale.uid)) + "?")) {
+          store(SALES_STORE, sales().filter(function (other) {
+            return other.id !== sale.id;
+          }));
+          showSales();
+        }
+      };
+      actions.appendChild(open);
+      actions.appendChild(document.createTextNode(" "));
+      actions.appendChild(remove);
+      row.appendChild(actions);
+      body.appendChild(row);
+    });
+    var total = list.reduce(function (sum, sale) {
+      return sum + (Number(sale.amount) || 0);
+    }, 0);
+    $("#sales-total").textContent = list.length ? "- " + list.length + " lesen, RM" + total : "- belum ada";
+  }
+
+  $("#secret-save").onclick = function () {
+    if (useSecret($("#secret").value, $("#secret-hex").checked, $("#secret-keep").checked)) {
+      $("#secret").value = "";
+      $("#secret-card").open = false;
+      toast("Rahsia sedia digunakan");
+    }
+  };
+  $("#secret-forget").onclick = function () {
+    secret = null;
+    store(SECRET_STORE, null);
+    showSecret();
+    update();
+    toast("Rahsia dilupakan");
+  };
+  $("#message").oninput = readMessage;
+  ["#uid", "#callsign", "#link", "#phone"].forEach(function (selector) {
+    $(selector).oninput = update;
+  });
+  $("#paste").onclick = async function () {
+    try {
+      $("#message").value = await navigator.clipboard.readText();
+      readMessage();
+    } catch (error) {
+      toast("Tekan lama dalam kotak dan pilih Tampal");
+      $("#message").focus();
+    }
+  };
+  $("#clear").onclick = function () {
+    ["#message", "#uid", "#callsign", "#link", "#phone"].forEach(function (selector) {
+      $(selector).value = "";
+    });
+    update();
+  };
+  $("#copy-reply").onclick = function () {
+    copy($("#reply").value, "Balasan disalin - tampal dalam WhatsApp");
+  };
+  $("#copy-key").onclick = function () {
+    copy(L.groups(current.key), "Kunci disalin");
+  };
+  $("#record").onclick = function () {
+    var list = sales();
+    if (list.some(function (sale) { return sale.uid === current.uid; }) && !confirm("ID peranti ini sudah ada dalam rekod. Rekod sekali lagi?")) {
+      return;
+    }
+    var now = new Date();
+    var local = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 19);
+    list.push({ id: now.getTime(), date: local, uid: current.uid, callsign: current.callsign, link: current.link,
+      phone: $("#phone").value.replace(/\D/g, ""), amount: PRICE });
+    store(SALES_STORE, list);
+    showSales();
+    toast("Jualan direkodkan");
+  };
+  $("#export").onclick = function () {
+    var rows = [["tarikh", "tanda_panggilan", "id_peranti", "telefon", "rm"]].concat(sales().map(function (sale) {
+      return [sale.date, sale.callsign || "", sale.uid, sale.phone || "", sale.amount];
+    }));
+    var csv = rows.map(function (row) {
+      return row.map(function (value) {
+        return '"' + String(value).replace(/"/g, '""') + '"';
+      }).join(",");
+    }).join("\r\n");
+    var link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob(["\ufeff" + csv], { type: "text/csv" }));
+    link.download = "jualan-lesen-murai.csv";
+    link.click();
+  };
+
+  var saved = load(SECRET_STORE, null);
+  if (saved && saved.text) {
+    secret = L.secretBytes(saved.text, Boolean(saved.hex));
+    $("#secret-hex").checked = Boolean(saved.hex);
+  }
+  showSecret();
+  showSales();
+  update();
+})();
+</script>
+</body>
+</html>
