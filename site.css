@@ -199,3 +199,32 @@ kbd { display: inline-block; min-width: 26px; padding: 2px 7px; border-radius: 7
   .install, .three, .contact { grid-template-columns: 1fr; }
   .keys td:first-child { white-space: normal; }
 }
+
+/* ---------- Panduan peranti (cardputer.html) ---------- */
+.toc { margin-top: 26px; max-width: 760px; }
+.toc b { display: block; font: 600 16px/1.3 var(--display); margin-bottom: 8px; }
+.toc ol { list-style: none; counter-reset: toc; columns: 2; column-gap: 28px; }
+.toc li { counter-increment: toc; break-inside: avoid; padding: 3px 0; }
+.toc li::before { content: counter(toc) "."; display: inline-block; width: 28px; color: var(--faint); font-variant-numeric: tabular-nums; }
+.toc a { font-weight: 600; }
+.toc a:hover, .para a, .note a, .steps a, .faq a, .list a { color: var(--accent); }
+.lcds { display: flex; flex-wrap: wrap; gap: 14px; margin: 14px 0 4px; }
+.lcd { margin: 0; width: 276px; max-width: 100%; }
+.lcd img { display: block; width: 100%; height: auto; image-rendering: pixelated; border: 10px solid #1d2126; border-radius: 12px; background: #080a0e; box-shadow: var(--shadow); }
+.lcd figcaption, .shot figcaption { margin-top: 7px; color: var(--faint); font-size: 13px; line-height: 1.45; }
+.shot { margin: 16px 0 6px; }
+.shot img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); background: #f4f6fa; }
+.shot.narrow img { max-width: min(100%, 480px); }
+.shot.phone img { max-width: min(100%, 290px); }
+.pair { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 26px; align-items: start; margin-bottom: 14px; }
+.pair > .shot { margin-top: 0; }
+.pair .steps { margin-bottom: 12px; }
+main > section.wrap > .list { margin-bottom: 14px; max-width: 860px; }
+main > section.wrap > .card.table-card { margin-bottom: 14px; }
+.steps li > p + p { margin-top: 0; }
+.lcds + .list, .shot + .list { margin-top: 14px; }
+@media (max-width: 860px) {
+  .toc ol { columns: 1; }
+  .pair { grid-template-columns: 1fr; }
+  .lcd { width: 100%; max-width: 276px; }
+}

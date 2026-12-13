@@ -9,7 +9,8 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 (AllStarLink, IAX2, EchoLink and Murai Net).
 
 - Laman / site: https://murainet.github.io/
-- Papan yang disokong / supported board: M5Stack Cardputer ADV
+- Panduan Cardputer / Cardputer guide: https://murainet.github.io/cardputer.html
+- Peranti yang disokong / supported devices: Murai Cardputer (M5Stack Cardputer ADV); Murai rev B akan datang / coming
 - Fail firmware / firmware files: `firmware/cardputer-adv/`
 - Stesen Murai Net dalam talian / Murai Net stations online: http://murainet.duckdns.org/
 - Pengendali / operator: 9M2IBR, brahym@gmail.com
