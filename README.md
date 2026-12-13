@@ -19,17 +19,19 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.39-m9** (2026-12-13)
+**0.9.44-m9** (2026-12-14)
 
 **Bahasa Melayu**
 
-- Kunci lesen peranti kini kekal selepas Factory reset. Semua tetapan lain (Wi-Fi, akaun, profil) tetap dipadam.
-  Untuk membuang kunci: butang "Buang kunci" pada kad Lesen.
+- Dibaiki: butang Hantar, daftar masuk net, "Tanda semua dibaca" dan "Kosongkan peti masuk" pada halaman APRS gagal
+  dengan "Unknown action" (pelayan web peranti menolak tindakan baharu itu). Kini berfungsi.
+- Penerima atau mesej yang tidak sah ditolak serta-merta dengan sebabnya.
 
 **English**
 
-- The device licence key now survives a Factory reset. Every other setting (Wi-Fi, accounts, profiles) is still
-  erased. To remove the key: the "Remove key" button on the Licence card.
+- Fixed: the Send button, net check-ins, "Mark all read" and "Clear inbox" on the APRS page failed with
+  "Unknown action" (the device web server rejected the new actions). They work now.
+- An invalid destination or an empty message is rejected at once with the reason.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->

@@ -5,6 +5,100 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.44-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- Dibaiki: butang Hantar, daftar masuk net, "Tanda semua dibaca" dan "Kosongkan peti masuk" pada halaman APRS gagal
+  dengan "Unknown action" (pelayan web peranti menolak tindakan baharu itu). Kini berfungsi.
+- Penerima atau mesej yang tidak sah ditolak serta-merta dengan sebabnya.
+
+**English**
+
+- Fixed: the Send button, net check-ins, "Mark all read" and "Clear inbox" on the APRS page failed with
+  "Unknown action" (the device web server rejected the new actions). They work now.
+- An invalid destination or an empty message is rejected at once with the reason.
+
+## 0.9.43-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- Dibaiki: dalam mod EchoLink, bar status dan skrin panggilan menunjukkan awalan `ASL` (contoh `ASL *ECHOTEST*`).
+  Kini `EL *ECHOTEST*`.
+- Label codec pada skrin panggilan kini `gsm` bagi EchoLink dan Murai Net (dahulu sentiasa `ulaw`).
+
+**English**
+
+- Fixed: in EchoLink mode the status bar and the call screen showed the `ASL` prefix (for example
+  `ASL *ECHOTEST*`). It is now `EL *ECHOTEST*`.
+- The codec label on the call screen is now `gsm` for EchoLink and Murai Net (it always said `ulaw` before).
+
+## 0.9.42-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- Bacaan kehilangan paket ("Loss") pada skrin panggilan kini di tengah baris bawah, di antara codec dan pemasa,
+  berwarna merah. Ia tidak lagi mengambil tempat baris lokasi nod.
+
+**English**
+
+- The packet loss reading ("Loss") on the call screen is now in the middle of the bottom line, between the codec and
+  the timer, in red. It no longer takes the place of the node location line.
+
+## 0.9.41-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- Baharu: mesej APRS melalui APRS-IS (rangkaian internet APRS; tiada radio diperlukan). Halaman web baharu **APRS**:
+  hidupkan, isi tanda panggilan APRS dengan SSID (contoh `9M2IBR-2`), hantar mesej kepada mana-mana stesen, dan lihat
+  peti masuk serta status penghantaran (menunggu, dihantar, diterima, tiada ack).
+- Daftar masuk net dengan satu klik: APRSThursday (`ANSRVR`, `CQ HOTG`), Hamfinity (`9M4GKS`, `CQ HAMFINITY`), CQDX
+  (`9M4GHZ`, `CQ DXMY`) dan APRSMY (`APRSMY`, `CHECK`), diikuti teks daftar masuk anda.
+- Apabila mesej masuk: notis pada skrin, bip, dan ikon sampul surat berkelip pada bar status sehingga mesej ditanda
+  dibaca. Mesej bernombor di-ack secara automatik; mesej keluar dihantar semula sehingga lima kali jika tiada ack.
+- Peranti kekal bersambung ke APRS-IS selagi Wi-Fi ada, tanpa mengganggu panggilan suara. Tiada lesen peranti
+  diperlukan untuk APRS. Mesej yang dihantar semasa peranti mati belum dapat diterima (akan datang).
+- Konsol: `connect <nod>` menyambung ke nod AllStarLink tertentu.
+
+**English**
+
+- New: APRS messages through APRS-IS (the APRS internet network; no radio needed). New **APRS** web page: turn it
+  on, enter your APRS callsign with SSID (example `9M2IBR-2`), send a message to any station, and see the inbox and
+  the delivery state (queued, sent, delivered, no ack).
+- One-click net check-ins: APRSThursday (`ANSRVR`, `CQ HOTG`), Hamfinity (`9M4GKS`, `CQ HAMFINITY`), CQDX (`9M4GHZ`,
+  `CQ DXMY`) and APRSMY (`APRSMY`, `CHECK`), followed by your check-in text.
+- When a message arrives: a notice on the screen, a beep, and a blinking envelope icon on the status bar until the
+  messages are marked read. Numbered messages are acknowledged automatically; outgoing messages are retried up to
+  five times when no ack comes back.
+- The device stays connected to APRS-IS while Wi-Fi is up, without disturbing voice calls. No device licence is
+  needed for APRS. Messages sent while the device is off are not received yet (planned).
+- Console: `connect <node>` connects to a given AllStarLink node.
+
+## 0.9.40-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- Skrin panggilan kini menunjukkan siapa di hujung sana, bukan nombor nod yang sama pada tiga baris. Bagi nod
+  AllStarLink: tanda panggilan pada baris besar, kemudian keterangan nod dan lokasinya (contoh: `K6JSI`,
+  `WIN System Hub`, `Los Angeles, CA`). Semasa memancar, nama nod ditambah pada tajuk (`> ASL 55553 Parrot+`).
+- Nama yang anda simpan dalam Saved nodes turut ditunjukkan pada skrin panggilan.
+- Skrin utama menunjukkan nama dan lokasi nod di bawah logo semasa bersambung, dan kad utama antara muka web
+  menunjukkan tanda panggilan, keterangan dan lokasi nod.
+- Maklumat itu dicari sekali bagi setiap nod di stats.allstarlink.org, di latar belakang selepas menyambung (tidak
+  melambatkan sambungan), dan disimpan dalam peranti. Suis: halaman Nod > "Tunjuk nama nod" (lalai hidup).
+
+**English**
+
+- The call screen now shows who is at the other end instead of the same node number on three lines. For an
+  AllStarLink node: the callsign on the large line, then the node description and its location (example: `K6JSI`,
+  `WIN System Hub`, `Los Angeles, CA`). While transmitting, the node name is added to the heading
+  (`> ASL 55553 Parrot+`).
+- The name you saved under Saved nodes is shown on the call screen too.
+- The main screen shows the node name and location under the logo while connected, and the main card of the web
+  interface shows the node callsign, description and location.
+- The details are looked up once per node at stats.allstarlink.org, in the background after connecting (it does not
+  slow the connection down), and are stored on the device. Switch: Nodes page > "Show node names" (on by default).
+
 ## 0.9.39-m9 (2026-12-13)
 
 **Bahasa Melayu**
