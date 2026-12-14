@@ -19,19 +19,39 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.44-m9** (2026-12-14)
+**0.9.46-m9** (2026-12-14)
 
 **Bahasa Melayu**
 
-- Dibaiki: butang Hantar, daftar masuk net, "Tanda semua dibaca" dan "Kosongkan peti masuk" pada halaman APRS gagal
-  dengan "Unknown action" (pelayan web peranti menolak tindakan baharu itu). Kini berfungsi.
-- Penerima atau mesej yang tidak sah ditolak serta-merta dengan sebabnya.
+- Baharu: mesej APRS terus pada peranti, tanpa pelayar. Menu utama kini ada **APRS messages** (bilangan mesej belum
+  dibaca ditunjukkan di sebelahnya):
+  - **Inbox**: senarai mesej diterima (sampul = belum dibaca). OK membuka mesej penuh dengan pengirim dan masa;
+    Atas/Bawah beralih ke mesej lain; OK sekali lagi untuk membalas. "Clear inbox" mengosongkannya.
+  - **Write message**: taip tanda panggilan penerima (contoh 9M2ABC-7), kemudian teks hingga 67 aksara.
+  - **Check in to a net**: pilih APRSThursday, Hamfinity, CQDX atau APRSMY dan sahkan; baris "Text" menukar teks
+    daftar masuk.
+  - **Sent messages**: mesej dihantar dengan keadaannya (sedang dihantar, diterima, tiada ack, ditolak); OK untuk
+    menulis lagi kepada stesen yang sama.
+  - **APRS: on/off** dan **My call** menghidupkan APRS dan menetapkan tanda panggilan-SSID pada peranti.
+  Mesej yang ditulis semasa APRS belum dalam talian dibariskan dan dihantar apabila sambungan pulih.
+- Dibaiki: arahan konsol `aprs on` / `aprs off` kini disimpan; sebelum ini ia kembali kepada nilai lama selepas
+  peranti dihidupkan semula.
 
 **English**
 
-- Fixed: the Send button, net check-ins, "Mark all read" and "Clear inbox" on the APRS page failed with
-  "Unknown action" (the device web server rejected the new actions). They work now.
-- An invalid destination or an empty message is rejected at once with the reason.
+- New: APRS messages on the device itself, no browser needed. The main menu now has **APRS messages** (the number
+  of unread messages is shown next to it):
+  - **Inbox**: received messages (envelope = unread). OK opens the full message with its sender and time; Up/Down
+    moves to the other messages; OK again to reply. "Clear inbox" empties it.
+  - **Write message**: type the destination callsign (for example 9M2ABC-7), then up to 67 characters of text.
+  - **Check in to a net**: pick APRSThursday, Hamfinity, CQDX or APRSMY and confirm; the "Text" row changes the
+    check-in text.
+  - **Sent messages**: sent messages with their state (sending, delivered, no ack, rejected); OK writes again to
+    the same station.
+  - **APRS: on/off** and **My call** turn APRS on and set the callsign-SSID on the device.
+  A message written while APRS is not online is queued and sent when the connection returns.
+- Fixed: the console commands `aprs on` / `aprs off` are now saved; before, the setting returned to its old value
+  after a restart.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->

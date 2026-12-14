@@ -5,6 +5,74 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.46-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- Baharu: mesej APRS terus pada peranti, tanpa pelayar. Menu utama kini ada **APRS messages** (bilangan mesej belum
+  dibaca ditunjukkan di sebelahnya):
+  - **Inbox**: senarai mesej diterima (sampul = belum dibaca). OK membuka mesej penuh dengan pengirim dan masa;
+    Atas/Bawah beralih ke mesej lain; OK sekali lagi untuk membalas. "Clear inbox" mengosongkannya.
+  - **Write message**: taip tanda panggilan penerima (contoh 9M2ABC-7), kemudian teks hingga 67 aksara.
+  - **Check in to a net**: pilih APRSThursday, Hamfinity, CQDX atau APRSMY dan sahkan; baris "Text" menukar teks
+    daftar masuk.
+  - **Sent messages**: mesej dihantar dengan keadaannya (sedang dihantar, diterima, tiada ack, ditolak); OK untuk
+    menulis lagi kepada stesen yang sama.
+  - **APRS: on/off** dan **My call** menghidupkan APRS dan menetapkan tanda panggilan-SSID pada peranti.
+  Mesej yang ditulis semasa APRS belum dalam talian dibariskan dan dihantar apabila sambungan pulih.
+- Dibaiki: arahan konsol `aprs on` / `aprs off` kini disimpan; sebelum ini ia kembali kepada nilai lama selepas
+  peranti dihidupkan semula.
+
+**English**
+
+- New: APRS messages on the device itself, no browser needed. The main menu now has **APRS messages** (the number
+  of unread messages is shown next to it):
+  - **Inbox**: received messages (envelope = unread). OK opens the full message with its sender and time; Up/Down
+    moves to the other messages; OK again to reply. "Clear inbox" empties it.
+  - **Write message**: type the destination callsign (for example 9M2ABC-7), then up to 67 characters of text.
+  - **Check in to a net**: pick APRSThursday, Hamfinity, CQDX or APRSMY and confirm; the "Text" row changes the
+    check-in text.
+  - **Sent messages**: sent messages with their state (sending, delivered, no ack, rejected); OK writes again to
+    the same station.
+  - **APRS: on/off** and **My call** turn APRS on and set the callsign-SSID on the device.
+  A message written while APRS is not online is queued and sent when the connection returns.
+- Fixed: the console commands `aprs on` / `aprs off` are now saved; before, the setting returned to its old value
+  after a restart.
+
+## 0.9.45-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- Ingatan bebas bertambah kira-kira 42 kB (diukur pada Murai Cardputer yang melahu dengan pelayar bersambung:
+  daripada ~73 kB kepada ~120 kB). Peranti kini mempunyai ruang yang jauh lebih selesa semasa sambungan selamat
+  (TLS) ke AllStarLink dan semasa halaman web dimuat.
+- Dibaiki: apabila stesen lain log masuk ke APRS-IS dengan tanda panggilan dan SSID yang sama (contohnya iGate atau
+  aplikasi telefon anda), Murai menyambung semula setiap beberapa saat tanpa henti dan mengganggu stesen itu. Kini
+  sambungan semula dilambatkan beransur-ansur (5 saat hingga 2 minit) dan notis "APRS: SSID in use" dipaparkan.
+  Gunakan SSID yang berbeza bagi setiap stesen.
+- Dibaiki: permintaan tanpa log masuk ke antara muka web yang berkata laluan tidak lagi boleh membuat peranti
+  memperuntukkan ingatan.
+- Gelung utama lebih ringan: status web tidak lagi dibina setiap saat apabila tiada pelayar yang bersambung, dan
+  semakan mod profil tidak lagi memperuntukkan ingatan pada setiap pusingan.
+- Konsol: `heap boot` (ingatan yang diambil setiap langkah but) dan `tasks` (baki tindanan setiap tugas dan masa
+  setiap bahagian gelung utama).
+
+**English**
+
+- About 42 kB more free memory (measured on an idle Murai Cardputer with a browser connected: from ~73 kB to
+  ~120 kB). The device now has far more headroom during secure (TLS) connections to AllStarLink and while the web
+  page loads.
+- Fixed: when another station logged in to APRS-IS with the same callsign and SSID (for example your iGate or a
+  phone app), Murai reconnected every few seconds without end and disturbed that station. Reconnects now back off
+  gradually (5 seconds up to 2 minutes) and the notice "APRS: SSID in use" is shown. Use a different SSID for
+  each station.
+- Fixed: requests without a login to a password-protected web interface can no longer make the device allocate
+  memory.
+- A lighter main loop: the web status is no longer built every second when no browser is connected, and profile
+  mode checks no longer allocate memory on every pass.
+- Console: `heap boot` (memory taken by each boot step) and `tasks` (free stack of every task and the time spent in
+  each part of the main loop).
+
 ## 0.9.44-m9 (2026-12-14)
 
 **Bahasa Melayu**
