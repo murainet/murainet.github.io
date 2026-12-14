@@ -5,6 +5,110 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.53-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Murai Digital: DMR Homebrew dan YSF DN (V/D Mode 2) untuk eksperimen radio amatur. Menggunakan xombe 0.1.0 (MIT).
+- Sambungan → Tetapan DMR → Import kenalan RadioID. Pratonton CSV sendiri dalam pelayar, pilih awalan ID dan
+  simpan sehingga 20,000 kenalan pada Cardputer. Tiada direktori pengguna dibekalkan. Simpan CSV untuk import semula.
+- Pemasangan pertama versi ini memerlukan aplikasi dan sistem fail web yang sepadan. Pemasangan semula sistem fail
+  menggantikan jadual kenalan lama. Gunakan hanya data yang anda berhak gunakan serta patuhi syarat rangkaian setempat.
+
+**English**
+
+- Murai Digital: experimental Homebrew DMR and YSF DN (V/D Mode 2) for amateur radio. Uses xombe 0.1.0 (MIT).
+- Connections → DMR settings → Import RadioID contacts. Preview your own CSV in the browser, select ID prefixes
+  and save up to 20,000 contacts on the Cardputer. No user directory is bundled. Keep your CSV to import it again.
+- First installation of this version needs both the application and matching web filesystem. Reinstalling the filesystem
+  replaces any existing contacts. Use data you are entitled to use and observe the applicable network rules.
+
+## 0.9.52-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Pendaftaran nod AllStarLink mengikut profil dan panggilan ASL yang diminta. Tugas HTTPS melepaskan
+  tindanannya antara permintaan. Pendaftaran boleh ditangguhkan apabila audio aktif atau RAM tidak mencukupi.
+- WebSocket berkongsi penimbal antara pelayar, menghadkan saiz sejarah log dan melangkau status lama
+  jika pelayar lambat. Arahan `heap` turut melaporkan penggunaan RAM web dan pendaftaran nod.
+
+**English**
+
+- AllStarLink node registration follows the profile and explicit ASL calls. The HTTPS task releases its
+  stack between requests. Registration can be deferred during audio activity or when memory is low.
+- WebSocket clients share message buffers. Log history is bounded by bytes and slow browsers skip stale
+  status updates. The `heap` command now reports web and node registration memory diagnostics.
+
+## 0.9.51-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- EchoLink: cari stesen tanpa membuat panggilan, lihat status sibuk dan pantau tempoh serta paket suara.
+- Panggilan keluar: pulih daripada kegagalan membuka direktori, abaikan audio berganda dan lepaskan proksi
+  selepas daftar keluar. Panggilan masuk masih belum disokong.
+
+**English**
+
+- EchoLink: look up a station without calling it, check its busy status and monitor call time and voice packets.
+- Outgoing calls: recover from directory connection failures, ignore duplicate audio and release the proxy
+  on sign-out. Incoming calls are still unsupported.
+
+## 0.9.50-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- Diubah: bentuk gelombang audio dalam kad **Dengar di sini** kini lebih kecil dan hanya muncul apabila "Mainkan
+  audio yang diterima dalam pelayar ini" dihidupkan.
+
+**English**
+
+- Changed: the audio waveform in the **Listen here** card is now smaller and only appears while "Play received
+  audio in this browser" is switched on.
+
+## 0.9.49-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- Diubah: kad **Sambung pantas** pada halaman Radio kini mengikut mod profil aktif. Profil AllStarLink (atau IAX2)
+  hanya menunjukkan nod, dan profil EchoLink hanya menunjukkan stesen EchoLink. Tajuk kad menyatakan jenisnya,
+  contohnya "Sambung pantas AllStarLink". Tab Semua/AllStarLink/EchoLink dan pilihan jenis pada medan sambung
+  dibuang.
+- Diubah: dialog **Urus** dan **+ Tambah** hanya mengurus kegemaran jenis profil itu. Kegemaran jenis yang lain
+  kekal tersimpan dan muncul semula apabila profil ditukar.
+
+**English**
+
+- Changed: the **Quick connect** card on the Radio page now follows the active profile's mode. An AllStarLink (or
+  IAX2) profile shows only nodes, and an EchoLink profile shows only EchoLink stations. The card title names the
+  kind, for example "Quick connect AllStarLink". The All/AllStarLink/EchoLink tabs and the network selector next to
+  the connect field are gone.
+- Changed: the **Manage** dialog and **+ Add** only handle favourites of that profile's kind. Favourites of the
+  other kind stay saved and come back when the profile is switched.
+
+## 0.9.48-m9 (2026-12-14)
+
+**Bahasa Melayu**
+
+- Baharu: halaman **Sambungan** dalam antara muka web. Semua tetapan sambungan kini di satu tempat: kad
+  **Penyambung** (mod profil: AllStarLink, IAX2 atau EchoLink, bersama medan IAX2), **Profil konfigurasi**,
+  **AllStarLink** (akaun allstarlink.org dan "Sambung sebagai nod sendiri") dan **EchoLink**. Kad-kad ini dialihkan
+  daripada halaman Sistem.
+- Diubah: kad **Stesen** pada halaman Sistem kini hanya mengandungi tanda panggilan, dengan butang Simpan sendiri.
+  Akaun AllStarLink disimpan dan disemak dari halaman Sambungan.
+- Diubah: apabila Sambung ditekan tetapi stesen EchoLink atau tetapan IAX2 profil belum diisi, web kini membuka
+  halaman Sambungan.
+
+**English**
+
+- New: a **Connections** page in the web interface. Every connection setting is now in one place: the **Connector**
+  card (the profile's mode: AllStarLink, IAX2 or EchoLink, with the IAX2 fields), **Configuration profiles**,
+  **AllStarLink** (the allstarlink.org account and "Connect as my own node") and **EchoLink**. These cards moved
+  from the System page.
+- Changed: the **Station** card on the System page now holds only the callsign, with its own Save button. The
+  AllStarLink account is saved and checked from the Connections page.
+- Changed: when Connect is pressed but the profile's EchoLink station or IAX2 settings are missing, the web now
+  opens the Connections page.
+
 ## 0.9.47-m9 (2026-12-14)
 
 **Bahasa Melayu**
