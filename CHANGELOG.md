@@ -5,6 +5,50 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.56-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- BrandMeister melalui ODTP kini pilihan dalam profil DMR. Pilih Sambungan → Tambah profil → DMR → BrandMeister · ODTP. Master lalai Malaysia: 5021, UDP 54006. Gunakan akaun aktif dan ID DMR tujuh digit anda sendiri, tanpa akhiran hotspot.
+- Sambungan BrandMeister dimulakan secara manual. Sasaran awal ialah ID peribadi 9990 (Parrot). Memilih kumpulan bual menggunakan langganan, tanpa pancaran senyap. Ujian pelayan tiruan dan LAN lulus; operasi pada master BrandMeister sebenar belum disahkan.
+- Termasuk tab profil, Persediaan Pantas dengan tanda panggilan dan Wi-Fi, dan Parrot Test Murai Net. Untuk mendapatkan pemilih rangkaian baharu, gunakan pemasang USB yang mengemas kini aplikasi dan WebUI bersama. Jika mengemas kini, jangan pilih padam. Sediakan CSV RadioID untuk mengimport semula kenalan selepas pemasangan.
+
+**English**
+
+- BrandMeister via ODTP is now a DMR profile option. Choose Connections → Add profile → DMR → BrandMeister · ODTP. The default master is Malaysia 5021, UDP 54006. Use your own active account and seven-digit DMR ID without a hotspot suffix.
+- Connect to BrandMeister manually. The initial target is private ID 9990 (Parrot). Talkgroup selection uses a subscription without a silent transmission. Mock server and LAN tests passed; operation on a live BrandMeister master has not been verified.
+- Includes profile tabs, callsign and Wi-Fi Quick Setup, and Murai Net Parrot Test. Use the USB installer to update the application and WebUI together for the new network selector. When upgrading, do not select erase. Keep your RadioID CSV to reimport contacts after installation.
+
+## 0.9.55-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Cardputer ADV: buka **Murai Net → Parrot Test**. Tahan **M** untuk bercakap (maksimum 20 saat), kemudian lepaskan untuk mendengar gema. Pilihan lain: **Send voice clip** atau **Send 3 s tone**.
+- Ujian dihantar terus kepada PARROT, bukan kepada ahli kumpulan. Skrin menunjukkan kemajuan dan bilangan paket TX/RX. Tekan **Back** untuk membatalkan. Selepas ujian, peranti kembali ke skrin utama tanpa menukar profil atau kumpulan.
+- Memerlukan sambungan Murai Net, hak memancar dan pelayan yang menyokong PARROT. Dari 0.9.54-m9, hanya aplikasi perlu dikemas kini; sistem fail web dan kenalan RadioID boleh dikekalkan.
+
+**English**
+
+- Cardputer ADV: open **Murai Net → Parrot Test**. Hold **M** to speak for up to 20 seconds, then release it to hear the echo. Alternatively select **Send voice clip** or **Send 3 s tone**.
+- The test goes directly to PARROT, not to group members. The screen shows progress and TX/RX packet counts. Press **Back** to cancel. The device returns to the home screen without changing the profile or group.
+- Requires an online Murai Net connection, permission to transmit and a PARROT-capable server. Upgrading from 0.9.54-m9 only requires the application image; the web filesystem and RadioID contacts can be retained.
+
+## 0.9.54-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Persediaan Pantas pada Cardputer ADV baharu hanya memerlukan tanda panggilan dan Wi-Fi. Murai Net ialah satu-satunya profil awal dan diaktifkan secara automatik. Profil sedia ada dikekalkan semasa kemas kini.
+- Sambungan kini menggunakan tab. Tekan **Tambah profil**, pilih mod dan simpan tetapan. Pilih **Aktifkan profil** untuk bertukar sambungan; melihat tab atau menyimpan profil baharu tidak menukar profil aktif.
+- Sehingga 10 profil termasuk Murai Net, AllStarLink, EchoLink, IAX2, DMR dan YSF. Tetapan berlainan boleh disimpan untuk mod yang sama. Profil Murai Net lalai dilindungi daripada pemadaman.
+- Kemas kini aplikasi dan sistem fail web bersama. Simpan CSV RadioID untuk import semula jika sistem fail diganti.
+
+**English**
+
+- Quick Setup on a fresh Cardputer ADV only needs a callsign and Wi-Fi. Murai Net is the only initial profile and is activated automatically. Upgrades retain existing profiles.
+- Connections now uses tabs. Choose **Add profile**, pick a mode and save its settings. Select **Activate profile** to switch connections; viewing a tab or saving a new profile does not change the active profile.
+- Up to 10 profiles including Murai Net, AllStarLink, EchoLink, IAX2, DMR and YSF. Different profiles can use the same mode with separate settings. The default Murai Net profile is protected against deletion.
+- Update the application and web filesystem together. Keep your RadioID CSV for re-import if the filesystem is replaced.
+
 ## 0.9.53-m9 (2026-12-15)
 
 **Bahasa Melayu**

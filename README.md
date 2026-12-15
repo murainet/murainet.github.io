@@ -21,23 +21,19 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.53-m9** (2026-12-15)
+**0.9.56-m9** (2026-12-15)
 
 **Bahasa Melayu**
 
-- Murai Digital: DMR Homebrew dan YSF DN (V/D Mode 2) untuk eksperimen radio amatur. Menggunakan xombe 0.1.0 (MIT).
-- Sambungan → Tetapan DMR → Import kenalan RadioID. Pratonton CSV sendiri dalam pelayar, pilih awalan ID dan
-  simpan sehingga 20,000 kenalan pada Cardputer. Tiada direktori pengguna dibekalkan. Simpan CSV untuk import semula.
-- Pemasangan pertama versi ini memerlukan aplikasi dan sistem fail web yang sepadan. Pemasangan semula sistem fail
-  menggantikan jadual kenalan lama. Gunakan hanya data yang anda berhak gunakan serta patuhi syarat rangkaian setempat.
+- BrandMeister melalui ODTP kini pilihan dalam profil DMR. Pilih Sambungan → Tambah profil → DMR → BrandMeister · ODTP. Master lalai Malaysia: 5021, UDP 54006. Gunakan akaun aktif dan ID DMR tujuh digit anda sendiri, tanpa akhiran hotspot.
+- Sambungan BrandMeister dimulakan secara manual. Sasaran awal ialah ID peribadi 9990 (Parrot). Memilih kumpulan bual menggunakan langganan, tanpa pancaran senyap. Ujian pelayan tiruan dan LAN lulus; operasi pada master BrandMeister sebenar belum disahkan.
+- Termasuk tab profil, Persediaan Pantas dengan tanda panggilan dan Wi-Fi, dan Parrot Test Murai Net. Untuk mendapatkan pemilih rangkaian baharu, gunakan pemasang USB yang mengemas kini aplikasi dan WebUI bersama. Jika mengemas kini, jangan pilih padam. Sediakan CSV RadioID untuk mengimport semula kenalan selepas pemasangan.
 
 **English**
 
-- Murai Digital: experimental Homebrew DMR and YSF DN (V/D Mode 2) for amateur radio. Uses xombe 0.1.0 (MIT).
-- Connections → DMR settings → Import RadioID contacts. Preview your own CSV in the browser, select ID prefixes
-  and save up to 20,000 contacts on the Cardputer. No user directory is bundled. Keep your CSV to import it again.
-- First installation of this version needs both the application and matching web filesystem. Reinstalling the filesystem
-  replaces any existing contacts. Use data you are entitled to use and observe the applicable network rules.
+- BrandMeister via ODTP is now a DMR profile option. Choose Connections → Add profile → DMR → BrandMeister · ODTP. The default master is Malaysia 5021, UDP 54006. Use your own active account and seven-digit DMR ID without a hotspot suffix.
+- Connect to BrandMeister manually. The initial target is private ID 9990 (Parrot). Talkgroup selection uses a subscription without a silent transmission. Mock server and LAN tests passed; operation on a live BrandMeister master has not been verified.
+- Includes profile tabs, callsign and Wi-Fi Quick Setup, and Murai Net Parrot Test. Use the USB installer to update the application and WebUI together for the new network selector. When upgrading, do not select erase. Keep your RadioID CSV to reimport contacts after installation.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->
