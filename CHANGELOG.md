@@ -5,6 +5,62 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.60-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Tab Sambungan memaparkan nombor slot sebenar 1–10. Titik hijau menandakan profil aktif. Melihat tab lain tidak mengaktifkannya.
+- Di Radio, tekan **Tukar profil**, pilih profil tersimpan dan sahkan. Panggilan semasa akan tamat dan sambungan automatik mungkin bermula. Selesaikan pancaran dan simpan atau batalkan draf profil dahulu.
+
+**English**
+
+- Connections tabs show the actual slot numbers 1–10. A green dot marks the active profile. Viewing a different tab does not activate it.
+- On Radio, press **Switch profile**, choose a saved profile and confirm. The current call will end and automatic connection may start. Finish transmitting and save or cancel any profile draft first.
+
+## 0.9.59-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Radio → Sambung pantas Murai Net memaparkan semua tujuh kumpulan rasmi secara lalai. Ketik kumpulan atau masukkan nombor seperti `1234` atau `G1234`. Kumpulan yang bersambung ditanda ✓. Memilih kumpulan tidak memulakan pancaran.
+- Gunakan **+ Tambah** dan **Urus** untuk kegemaran profil. Pintasan rasmi tidak menggunakan slot kegemaran. Semasa berada dalam bilik ber-PIN, keluar melalui menu Sambungan dahulu. Memilih Parrot G9990 meminta pengesahan jika senarai pantauan perlu dikosongkan.
+
+**English**
+
+- Radio → Quick connect Murai Net shows all seven official groups by default. Tap a group or enter a number such as `1234` or `G1234`. A check mark identifies the connected group. Selecting a group does not start a transmission.
+- Use **+ Add** and **Manage** for profile favourites. Official shortcuts take no favourite slots. Leave a PIN room through Connections before switching to a public group. Selecting Parrot G9990 asks for confirmation before clearing a non-empty monitor list.
+
+## 0.9.58-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Murai Net: pilih G1 Semua Murai, G10 Sembang Santai, G20 Teknikal, G100 Selangor, G101 Kuala Selangor, G502 Malaysia atau G9990 Parrot. Nombor awam lain membentuk kumpulan dinamik apabila pengguna menyertainya.
+- Di Sambungan → Murai Net, simpan hingga 12 kegemaran dan pantau tiga kumpulan tambahan. Pada Cardputer ADV, tekan C → Groups untuk menukar kumpulan tanpa menukar profil. Active groups menunjukkan bilangan ahli.
+- Bilik ber-PIN memerlukan lesen Murai. Ahli pertama menetapkan PIN 6–12 digit sehingga ahli terakhir keluar. PIN mengawal akses sahaja; suara tidak disulitkan. Gunakan Wi-Fi yang dipercayai.
+- Kemas kini pelayan Murai Net dahulu. Gunakan aplikasi dan WebUI sepadan, simpan sandaran dan CSV RadioID. G9990 dan bilik ber-PIN tidak menyokong pantauan kumpulan lain.
+
+**English**
+
+- Murai Net: choose G1 Semua Murai, G10 Sembang Santai, G20 Teknikal, G100 Selangor, G101 Kuala Selangor, G502 Malaysia or G9990 Parrot. Other public numbers create dynamic groups when joined.
+- Under Connections → Murai Net, save up to 12 favourites and monitor three additional groups. On Cardputer ADV, press C → Groups to switch groups without switching profiles. Active groups shows member counts.
+- PIN rooms require a Murai device licence. The first member sets a 6–12 digit PIN until the last member leaves. PINs control access only; voice is not encrypted. Use trusted Wi-Fi.
+- Update the Murai Net server first. Use matching firmware and WebUI, and keep a backup and your RadioID CSV. G9990 and PIN rooms do not monitor other groups.
+
+## 0.9.57-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Profil sambungan disimpan dengan lebih padat. Menukar profil hanya menulis nombor profil aktif. Jika tulisan itu gagal, profil lama kekal aktif.
+- Jika pertukaran versi lama tertangguh, peranti cuba memulihkan profil sasaran tanpa memulakan panggilan automatik pada but pemulihan. Semak profil sebelum menyambung secara manual.
+- WebUI memaparkan penggunaan NVS, mengekalkan draf jika profil berubah di peranti lain dan tidak lagi berulang kali mengunci borang apabila status tidak sepadan. Ralat sambungan tidak lagi membuka demo secara automatik.
+- **Sebelum mengemas kini:** simpan sandaran dan fail CSV RadioID. Pasang aplikasi dan WebUI yang sepadan tanpa memadam seluruh flash. Pemasangan semula LittleFS memerlukan import semula RadioID. Format profil baharu tidak serasi dengan firmware lama.
+
+**English**
+
+- Connection profiles use more compact storage. Switching writes only the active profile number. If this write fails, the previous profile stays active.
+- When a legacy switch was interrupted, Murai attempts to restore the intended profile without automatically calling on the recovery boot. Check the profile before connecting manually.
+- The WebUI shows NVS usage, preserves drafts when another client changes profiles and avoids repeatedly locking the form on a status mismatch. Connection errors no longer silently open the demo.
+- **Before upgrading:** keep a backup and your RadioID CSV. Install the matching application and WebUI without erasing the entire flash. Replacing LittleFS requires a RadioID re-import. Older firmware cannot read the new profile format.
+
 ## 0.9.56-m9 (2026-12-15)
 
 **Bahasa Melayu**
