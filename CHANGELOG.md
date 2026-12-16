@@ -5,6 +5,108 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.68-m9 (2026-12-16)
+
+**Bahasa Melayu**
+
+- Murai Digital untuk Cardputer ADV kini menggunakan 8,592 bait kurang RAM statik untuk paparan dan audio. Pendaftaran AllStarLink menggunakan tindanan TLS yang lebih kecil. Sebahagian kemas kini status web ditangguhkan sementara pendaftaran berlangsung.
+- Buka **Sistem → Firmware** pada WebUI untuk melihat memori bebas, minimum sejak but dan blok bebas terbesar. Bacaan semasa diambil sebelum penyediaan data status, jadi angka WebUI versi lama tidak boleh dibandingkan secara langsung.
+- Untuk mendapatkan aplikasi dan WebUI yang sepadan, gunakan [pemasang USB](https://murainet.github.io/#pasang). Sandarkan tetapan dan simpan CSV RadioID dahulu. Jangan pilih **Erase** semasa naik taraf. Import semula kenalan tempatan selepas pemasangan.
+
+**English**
+
+- Murai Digital on Cardputer ADV now uses 8,592 fewer bytes of static RAM for display and audio. AllStarLink registration uses a smaller TLS stack. Some web status updates wait until registration completes.
+- Open **System → Firmware** in the WebUI to see free memory, the minimum since boot and the largest free block. Free memory is now sampled before preparing the status response, so readings from older WebUI versions are not directly comparable.
+- Use the [USB installer](https://murainet.github.io/#pasang) to update the application and WebUI together. Back up settings and keep your RadioID CSV first. Leave **Erase** unchecked when upgrading. Reimport local contacts after installation.
+
+## 0.9.67-m9 (2026-12-16)
+
+**Bahasa Melayu**
+
+- **Audio → MDC1200 RX** menyahkod ID PTT pada awal atau akhir pancaran melalui audio AllStarLink, IAX2 dan EchoLink. Semak lapan penerimaan terakhir dan simpan sehingga 20 alias pada peranti. Sejarah dikosongkan apabila peranti dimulakan semula.
+- Pada Cardputer, pilih **Settings → Audio → MDC1200 RX history → Self-test (no TX)** untuk menguji penyahkod tanpa memancar. Ujian ini tidak menambah rekod penerimaan. Penerimaan sebenar bergantung pada kualiti laluan audio.
+
+**English**
+
+- **Audio → MDC1200 RX** decodes PTT IDs at the start or end of transmissions received over AllStarLink, IAX2 and EchoLink audio. Review the last eight receptions and save up to 20 aliases on the device. Reception history clears on restart.
+- On the Cardputer, select **Settings → Audio → MDC1200 RX history → Self-test (no TX)** to check the decoder without transmitting. The test does not add a reception to the history. Live decoding depends on audio quality.
+
+## 0.9.66-m9 (2026-12-16)
+
+**Bahasa Melayu**
+
+- Tambah, sunting atau padam butang daftar masuk net di **APRS → Daftar masuk net → Urus** pada WebUI atau **A → Check in to a net → Manage buttons** pada peranti. Kedua-duanya menggunakan senarai yang sama.
+- Tetapkan nama butang, penerima APRS dan arahan net jika perlu. WebUI memaparkan pratonton dengan teks daftar masuk anda. Menyimpan tidak menghantar mesej. Pemadaman memerlukan pengesahan.
+
+**English**
+
+- Add, edit or delete net check-in buttons under **APRS → Check in to a net → Manage** in the WebUI or **A → Check in to a net → Manage buttons** on the device. Both use the same list.
+- Set a button name, APRS destination and optional net command. The WebUI previews the message with your check-in text. Saving never sends a message. Deleting a button requires confirmation.
+
+## 0.9.65-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Di **Settings → Audio → Roger beep** atau halaman Audio WebUI, pilih Mati, Nada biasa atau MDC1200. Tetapan lama dikekalkan. Mod MDC1200 menghantar satu ID unit selepas PTT mikrofon dilepaskan pada laluan suara AllStarLink, IAX2, EchoLink atau Murai Net.
+- Biarkan ID kosong untuk cadangan berdasarkan tanda panggilan, atau masukkan ID unit yang diperuntukkan kepada anda. Pastikan ID tidak bertindih. MDC1200 tidak menghantar teks tanda panggilan. Untuk memaparkannya, padankan ID dengan alias pada penerima yang menyokong fungsi itu.
+- Penyahkod perisian telah diuji di luar talian. Penerimaan bergantung pada radio, tetapan dan laluan audio. CWID pada kekunci **I** kekal berasingan.
+
+**English**
+
+- In **Settings → Audio → Roger beep** or WebUI Audio, choose Off, Standard tone or MDC1200. Previous settings are preserved. MDC1200 sends a single unit ID on microphone PTT release over AllStarLink, IAX2, EchoLink or Murai Net voice paths.
+- Leave the ID blank for a callsign-based suggestion or enter your assigned unit ID. Check for conflicts. MDC1200 does not carry callsign text. Map the ID to a callsign alias on a receiver that supports it.
+- Tested offline with a software decoder. Reception depends on the radio, configuration and audio path. The **I** key remains a separate Morse CW ID.
+
+## 0.9.64-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Semak **Settings → Owner information → Callsign**. Dari skrin utama semasa panggilan AllStarLink, IAX2 atau EchoLink, tunggu sehingga saluran senyap dan tekan **I** sekali untuk menghantar tanda panggilan dalam Morse. Tekan **I** lagi untuk berhenti. Tidak perlu menahan PTT.
+- CWID menggunakan nada 700 Hz pada 15 WPM. Ia tidak dihantar secara automatik apabila anda menyambung dan tidak disambung semula selepas panggilan terputus.
+
+**English**
+
+- Check **Settings → Owner information → Callsign**. On the home screen during an AllStarLink, IAX2 or EchoLink call, wait for a clear channel and press **I** once to send your callsign in Morse. Press **I** again to stop. No need to hold PTT.
+- CW ID uses a 700 Hz tone at 15 WPM. It never starts automatically on connection or resumes after a dropped call.
+
+## 0.9.63-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Tekan **D → ASL codes** pada peranti untuk memilih satu daripada 16 kod. Untuk `*3`, `*2`, `*1` dan `*4`, masukkan nombor nod. Semak kod dan pilih **Send to** untuk menghantar atau **Save as** untuk menyimpan. Fungsi kod bergantung pada tetapan nod.
+- Medan DTMF pada peranti dan WebUI bermula dengan `*`. Padam tanda itu jika tidak diperlukan.
+- Dalam **Call node** atau **Call extension**, pilih **Add to list**. Masukkan nombor dan nama, kemudian tekan Enter untuk menyimpan tanpa membuat panggilan atau menukar nombor lalai.
+
+**English**
+
+- Press **D → ASL codes** on the device to choose from 16 codes. For `*3`, `*2`, `*1` or `*4`, enter the node number. Review the code, then choose **Send to** or **Save as**. Code functions depend on node configuration.
+- DTMF entry on the device and WebUI starts with `*`. Delete it for codes that do not need it.
+- In **Call node** or **Call extension**, choose **Add to list**. Enter a number and a name, then press Enter to save without dialling or changing the default number.
+
+## 0.9.62-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- AllStarLink dan IAX2 kini merundingkan codec µ-law, A-law atau GSM 06.10. Paparan menunjukkan codec dan sebab kegagalan panggilan jika tersedia.
+- Setiap profil IAX2 mempunyai senarai sambungan sendiri, berasingan daripada senarai nod AllStarLink.
+
+**English**
+
+- AllStarLink and IAX2 negotiate µ-law, A-law or GSM 06.10. The display shows the codec and the reason for a failed call when available.
+- Each IAX2 profile has its own extension list, separate from AllStarLink nodes.
+
+## 0.9.61-m9 (2026-12-15)
+
+**Bahasa Melayu**
+
+- Urus nombor, nama dan susunan pintasan di **Radio → Sambung pantas → Urus**.
+- Pad DTMF WebUI untuk AllStarLink dan IAX2 membolehkan kod disimpan mengikut profil. Pilih kod dan tekan **Hantar** semasa bersambung.
+
+**English**
+
+- Manage numbers, names and shortcut order under **Radio → Quick connect → Manage**.
+- The WebUI DTMF pad for AllStarLink and IAX2 saves codes per profile. Select a code and press **Send** during a call.
+
 ## 0.9.60-m9 (2026-12-15)
 
 **Bahasa Melayu**

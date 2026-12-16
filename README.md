@@ -24,17 +24,19 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.60-m9** (2026-12-15)
+**0.9.68-m9** (2026-12-16)
 
 **Bahasa Melayu**
 
-- Tab Sambungan memaparkan nombor slot sebenar 1–10. Titik hijau menandakan profil aktif. Melihat tab lain tidak mengaktifkannya.
-- Di Radio, tekan **Tukar profil**, pilih profil tersimpan dan sahkan. Panggilan semasa akan tamat dan sambungan automatik mungkin bermula. Selesaikan pancaran dan simpan atau batalkan draf profil dahulu.
+- Murai Digital untuk Cardputer ADV kini menggunakan 8,592 bait kurang RAM statik untuk paparan dan audio. Pendaftaran AllStarLink menggunakan tindanan TLS yang lebih kecil. Sebahagian kemas kini status web ditangguhkan sementara pendaftaran berlangsung.
+- Buka **Sistem → Firmware** pada WebUI untuk melihat memori bebas, minimum sejak but dan blok bebas terbesar. Bacaan semasa diambil sebelum penyediaan data status, jadi angka WebUI versi lama tidak boleh dibandingkan secara langsung.
+- Untuk mendapatkan aplikasi dan WebUI yang sepadan, gunakan [pemasang USB](https://murainet.github.io/#pasang). Sandarkan tetapan dan simpan CSV RadioID dahulu. Jangan pilih **Erase** semasa naik taraf. Import semula kenalan tempatan selepas pemasangan.
 
 **English**
 
-- Connections tabs show the actual slot numbers 1–10. A green dot marks the active profile. Viewing a different tab does not activate it.
-- On Radio, press **Switch profile**, choose a saved profile and confirm. The current call will end and automatic connection may start. Finish transmitting and save or cancel any profile draft first.
+- Murai Digital on Cardputer ADV now uses 8,592 fewer bytes of static RAM for display and audio. AllStarLink registration uses a smaller TLS stack. Some web status updates wait until registration completes.
+- Open **System → Firmware** in the WebUI to see free memory, the minimum since boot and the largest free block. Free memory is now sampled before preparing the status response, so readings from older WebUI versions are not directly comparable.
+- Use the [USB installer](https://murainet.github.io/#pasang) to update the application and WebUI together. Back up settings and keep your RadioID CSV first. Leave **Erase** unchecked when upgrading. Reimport local contacts after installation.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->
