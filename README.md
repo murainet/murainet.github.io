@@ -24,19 +24,21 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.68-m9** (2026-12-16)
+**0.9.70-m9** (2026-12-16)
 
 **Bahasa Melayu**
 
-- Murai Digital untuk Cardputer ADV kini menggunakan 8,592 bait kurang RAM statik untuk paparan dan audio. Pendaftaran AllStarLink menggunakan tindanan TLS yang lebih kecil. Sebahagian kemas kini status web ditangguhkan sementara pendaftaran berlangsung.
-- Buka **Sistem → Firmware** pada WebUI untuk melihat memori bebas, minimum sejak but dan blok bebas terbesar. Bacaan semasa diambil sebelum penyediaan data status, jadi angka WebUI versi lama tidak boleh dibandingkan secara langsung.
-- Untuk mendapatkan aplikasi dan WebUI yang sepadan, gunakan [pemasang USB](https://murainet.github.io/#pasang). Sandarkan tetapan dan simpan CSV RadioID dahulu. Jangan pilih **Erase** semasa naik taraf. Import semula kenalan tempatan selepas pemasangan.
+- Pada Cardputer ADV, tekan **A → Station location** untuk menyimpan, menyunting atau memadam lokasi tetap. Pilih **Send once** untuk menghantar sekali atau **Auto beacon: 30 min** untuk mengulang. Untuk berhenti, pilih **Location: beacon ON → Stop auto beacon**.
+- **APRS → Lokasi stesen** di WebUI dan menu peranti berkongsi satu lokasi yang kekal selepas mula semula. **Simpan lokasi** tidak menghantar apa-apa. Sesiapa yang mempunyai akses WebUI boleh membaca lokasi tersimpan. Penghantaran yang disahkan menjadikan lokasi awam. Ulangan berhenti apabila APRS terputus atau peranti dimulakan semula.
+- Di desktop, kad **Konsol** kini berada terus di bawah **Stesen** pada halaman **Sistem**. Susunan pada telefon kekal sama.
+- [Naik taraf melalui USB](https://murainet.github.io/#pasang) untuk mendapatkan aplikasi dan WebUI yang sepadan. Sandarkan tetapan dan simpan CSV RadioID dahulu. Jangan pilih **Erase** semasa naik taraf. Import semula kenalan selepas pemasangan.
 
 **English**
 
-- Murai Digital on Cardputer ADV now uses 8,592 fewer bytes of static RAM for display and audio. AllStarLink registration uses a smaller TLS stack. Some web status updates wait until registration completes.
-- Open **System → Firmware** in the WebUI to see free memory, the minimum since boot and the largest free block. Free memory is now sampled before preparing the status response, so readings from older WebUI versions are not directly comparable.
-- Use the [USB installer](https://murainet.github.io/#pasang) to update the application and WebUI together. Back up settings and keep your RadioID CSV first. Leave **Erase** unchecked when upgrading. Reimport local contacts after installation.
+- On the Cardputer ADV, press **A → Station location** to save, edit or delete a fixed position. Choose **Send once** or **Auto beacon: 30 min**. To stop, select **Location: beacon ON → Stop auto beacon**.
+- **APRS → Station location** in the WebUI and the device menu share one saved location across restarts. **Save location** does not transmit anything. Anyone with WebUI access can read the saved location. Confirming a transmission makes your location public. Repeating stops on APRS disconnect or restart.
+- On desktop, the **Console** card now sits directly below **Station** on the **System** page. The phone layout keeps its original order.
+- [Upgrade over USB](https://murainet.github.io/#pasang) to get the matching application and WebUI. Back up your settings and keep your RadioID CSV first. Leave **Erase** unchecked when upgrading. Reimport local contacts after installation.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->

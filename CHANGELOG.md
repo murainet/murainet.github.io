@@ -5,6 +5,36 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.70-m9 (2026-12-16)
+
+**Bahasa Melayu**
+
+- Pada Cardputer ADV, tekan **A → Station location** untuk menyimpan, menyunting atau memadam lokasi tetap. Pilih **Send once** untuk menghantar sekali atau **Auto beacon: 30 min** untuk mengulang. Untuk berhenti, pilih **Location: beacon ON → Stop auto beacon**.
+- **APRS → Lokasi stesen** di WebUI dan menu peranti berkongsi satu lokasi yang kekal selepas mula semula. **Simpan lokasi** tidak menghantar apa-apa. Sesiapa yang mempunyai akses WebUI boleh membaca lokasi tersimpan. Penghantaran yang disahkan menjadikan lokasi awam. Ulangan berhenti apabila APRS terputus atau peranti dimulakan semula.
+- Di desktop, kad **Konsol** kini berada terus di bawah **Stesen** pada halaman **Sistem**. Susunan pada telefon kekal sama.
+- [Naik taraf melalui USB](https://murainet.github.io/#pasang) untuk mendapatkan aplikasi dan WebUI yang sepadan. Sandarkan tetapan dan simpan CSV RadioID dahulu. Jangan pilih **Erase** semasa naik taraf. Import semula kenalan selepas pemasangan.
+
+**English**
+
+- On the Cardputer ADV, press **A → Station location** to save, edit or delete a fixed position. Choose **Send once** or **Auto beacon: 30 min**. To stop, select **Location: beacon ON → Stop auto beacon**.
+- **APRS → Station location** in the WebUI and the device menu share one saved location across restarts. **Save location** does not transmit anything. Anyone with WebUI access can read the saved location. Confirming a transmission makes your location public. Repeating stops on APRS disconnect or restart.
+- On desktop, the **Console** card now sits directly below **Station** on the **System** page. The phone layout keeps its original order.
+- [Upgrade over USB](https://murainet.github.io/#pasang) to get the matching application and WebUI. Back up your settings and keep your RadioID CSV first. Leave **Erase** unchecked when upgrading. Reimport local contacts after installation.
+
+## 0.9.69-m9 (2026-12-16)
+
+**Bahasa Melayu**
+
+- WebUI → **APRS → Lokasi stesen**: masukkan koordinat perpuluhan atau kod QTH Maidenhead (4, 6, 8 atau 10 aksara). Kod QTH menggunakan titik tengah petak grid. Pilih simbol peta, ketinggian dan komen jika perlu. Tiada penjejakan GPS.
+- Perkongsian dimatikan secara lalai. Selepas APRS-IS mengesahkan sambungan, semak butiran dan sahkan **Hantar sekali** atau **Hantar dan ulang**. Tanda panggilan, lokasi dan komen akan menjadi maklumat awam.
+- Ulangan lokasi tetap setiap 30 minit berterusan selepas pelayar ditutup. Pilih **Hentikan perkongsian** untuk membatalkannya. Ulangan juga berhenti apabila APRS terputus atau peranti dimulakan semula. Laporan yang telah dihantar tidak boleh ditarik balik.
+
+**English**
+
+- WebUI → **APRS → Station location**: enter decimal coordinates or a 4, 6, 8 or 10 character Maidenhead locator. A locator uses the centre of its grid square. Choose a map symbol and optionally enter altitude and a comment. No GPS tracking.
+- Sharing is off by default. Once APRS-IS verifies the connection, review the report and confirm **Send once** or **Send and repeat**. Your callsign, position and comment will be public.
+- Fixed reports repeat every 30 minutes even after closing the browser. Select **Stop sharing** to cancel. Repeating also stops on APRS disconnect or reboot. Previously sent reports cannot be withdrawn.
+
 ## 0.9.68-m9 (2026-12-16)
 
 **Bahasa Melayu**
