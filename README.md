@@ -24,23 +24,21 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.75-m9** (2026-12-17)
+**0.9.76-m9** (2026-12-17)
 
 **Bahasa Melayu**
 
-- Murai Digital untuk Cardputer ADV boleh menyemak versi melalui Wi-Fi atau hotspot telefon. Tekan **U** di skrin utama atau pilih **Settings → Kemas kini**. Semakan automatik tidak memasang apa-apa.
-- Jika ada versi baharu, pilih **Kemas kini** dengan kekunci **;** atau **.** dan tekan **Enter** pada Cardputer. **Nanti** ialah pilihan asal. Tamatkan panggilan dan putuskan pautan DMR/YSF sebelum memasang. Jangan matikan peranti semasa pemasangan.
-- Muat turun melalui HTTPS. Murai menyemak tandatangan digital, jenis peranti, nombor versi, saiz dan SHA-256. Kemas kini Internet menulis aplikasi sahaja, bukan WebUI, tetapan atau kenalan RadioID.
-- Versi lama perlu dinaik taraf sekali melalui [pemasang USB](https://murainet.github.io/#pasang) atau muat naik aplikasi secara manual jika WebUI sudah sepadan. [Panduan dan sandaran](https://murainet.github.io/cardputer.html#selenggara).
-- Paparan RX dan TX Murai Net kini meringkaskan destinasi dan tanda panggilan. Akses TX tertakluk kepada kebenaran pelayan.
+- Murai Digital untuk Cardputer ADV: tekan **V** di skrin utama untuk membuka **Voice Keyer**. Pilih suara lelaki atau perempuan dan mesej **CQ ringkas**, **CQ penuh** atau **Monitoring**. Pilih **Dengar dahulu** dan tekan **Enter** untuk mendengar melalui pembesar suara sahaja, tanpa TX. Tanda panggilan diambil daripada tetapan pemilik.
+- Tekan **Q** pada papan kekunci Cardputer di skrin utama untuk memancar sekali melalui pautan AllStarLink, IAX2, EchoLink atau kumpulan utama Murai Net biasa yang sedia aktif. Tekan **Q** sekali lagi atau **Back** untuk berhenti. Jika PTT digunakan untuk berhenti, lepaskan dahulu sebelum menekan semula untuk bercakap. Tiada ulangan automatik.
+- TX CQ memerlukan lesen yang disahkan dan saluran yang lapang. Fungsi ini tidak digunakan untuk DMR/YSF, panggilan peribadi, bilik ber-PIN, Parrot atau jambatan G59383. Untuk G59383, gunakan mikrofon dan kekunci **M** seperti biasa jika TX dibenarkan.
+- Klip suara disertakan dalam aplikasi dan dibaca sedikit demi sedikit daripada memori flash. Tidak perlu memuat turun suara atau memasang semula WebUI. Arahan konsol **audio cqheap** memaparkan bacaan heap bebas sebelum, semasa (sampel terendah) dan selepas penggunaan.
 
 **English**
 
-- Murai Digital for Cardputer ADV checks for updates over Wi-Fi or a phone hotspot. Press **U** on the home screen or select **Settings → Kemas kini**. Automatic checks never install an update.
-- Select **Kemas kini** with **;** or **.**, then press **Enter** on the device. **Nanti** (later) is the default. End calls and disconnect DMR/YSF links first. Keep the unit powered.
-- HTTPS downloads use signed metadata, board, version, length and SHA-256 checks. Only the app is written, not the WebUI, user settings or RadioID contacts.
-- Earlier builds require a one-time [USB upgrade](https://murainet.github.io/#pasang) or a manual app upload if the WebUI is compatible. [Upgrade and backup notes](https://murainet.github.io/cardputer.html#selenggara).
-- Shorter Murai Net RX/TX labels. Talk permissions remain under server control.
+- Murai Digital for Cardputer ADV: press **V** on Home to open **Voice Keyer**. Choose a male or female voice and a short CQ, full CQ or monitoring message. Select **Dengar dahulu** and press **Enter** for speaker-only preview without TX. The callsign comes from the owner settings.
+- Press physical **Q** on Home to send once over an active AllStarLink, IAX2 or EchoLink connection or an ordinary primary Murai Net group. Press **Q** again or **Back** to stop. If you use PTT to stop, release it before pressing again to speak. No automatic repeats.
+- CQ transmission requires a verified licence and an idle channel. Not for DMR/YSF, private calls, PIN rooms, Parrot or the G59383 bridge. On G59383, use the microphone and **M** as usual where transmission is allowed.
+- Speech is streamed from flash as part of the application. No voice download or WebUI reinstall is needed. The **audio cqheap** console command shows free heap before, during (lowest sample) and after use.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->
