@@ -24,21 +24,17 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.76-m9** (2026-12-17)
+**0.9.77-m9** (2026-12-18)
 
 **Bahasa Melayu**
 
-- Murai Digital untuk Cardputer ADV: tekan **V** di skrin utama untuk membuka **Voice Keyer**. Pilih suara lelaki atau perempuan dan mesej **CQ ringkas**, **CQ penuh** atau **Monitoring**. Pilih **Dengar dahulu** dan tekan **Enter** untuk mendengar melalui pembesar suara sahaja, tanpa TX. Tanda panggilan diambil daripada tetapan pemilik.
-- Tekan **Q** pada papan kekunci Cardputer di skrin utama untuk memancar sekali melalui pautan AllStarLink, IAX2, EchoLink atau kumpulan utama Murai Net biasa yang sedia aktif. Tekan **Q** sekali lagi atau **Back** untuk berhenti. Jika PTT digunakan untuk berhenti, lepaskan dahulu sebelum menekan semula untuk bercakap. Tiada ulangan automatik.
-- TX CQ memerlukan lesen yang disahkan dan saluran yang lapang. Fungsi ini tidak digunakan untuk DMR/YSF, panggilan peribadi, bilik ber-PIN, Parrot atau jambatan G59383. Untuk G59383, gunakan mikrofon dan kekunci **M** seperti biasa jika TX dibenarkan.
-- Klip suara disertakan dalam aplikasi dan dibaca sedikit demi sedikit daripada memori flash. Tidak perlu memuat turun suara atau memasang semula WebUI. Arahan konsol **audio cqheap** memaparkan bacaan heap bebas sebelum, semasa (sampel terendah) dan selepas penggunaan.
+- DTMF pada Cardputer: selepas menaip atau menyunting kod, tekan **✔** atau **Enter** untuk menghantarnya sekali. Ini juga terpakai apabila melengkapkan nombor nod dalam **ASL codes**. Skrin **Review DTMF** muncul selepas kod diterima untuk penghantaran. **Resend to** hanya untuk menghantar semula.
+- Memilih kod tersimpan atau pratetap lengkap masih memerlukan **Send to**. Menekan **Back**, menyimpan nama, atau bertukar panggilan tidak menghantar kod.
 
 **English**
 
-- Murai Digital for Cardputer ADV: press **V** on Home to open **Voice Keyer**. Choose a male or female voice and a short CQ, full CQ or monitoring message. Select **Dengar dahulu** and press **Enter** for speaker-only preview without TX. The callsign comes from the owner settings.
-- Press physical **Q** on Home to send once over an active AllStarLink, IAX2 or EchoLink connection or an ordinary primary Murai Net group. Press **Q** again or **Back** to stop. If you use PTT to stop, release it before pressing again to speak. No automatic repeats.
-- CQ transmission requires a verified licence and an idle channel. Not for DMR/YSF, private calls, PIN rooms, Parrot or the G59383 bridge. On G59383, use the microphone and **M** as usual where transmission is allowed.
-- Speech is streamed from flash as part of the application. No voice download or WebUI reinstall is needed. The **audio cqheap** console command shows free heap before, during (lowest sample) and after use.
+- Cardputer DTMF: finish a typed or edited code with **✔** or **Enter** to submit it once. This also applies to completing a node number in **ASL codes**. **Review DTMF** then offers **Resend to** for an intentional repeat.
+- Selecting a saved code or complete preset still requires **Send to**. Back, saving a name and a changed call do not transmit the code.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->

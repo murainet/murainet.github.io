@@ -5,6 +5,18 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.77-m9 (2026-12-18)
+
+**Bahasa Melayu**
+
+- DTMF pada Cardputer: selepas menaip atau menyunting kod, tekan **✔** atau **Enter** untuk menghantarnya sekali. Ini juga terpakai apabila melengkapkan nombor nod dalam **ASL codes**. Skrin **Review DTMF** muncul selepas kod diterima untuk penghantaran. **Resend to** hanya untuk menghantar semula.
+- Memilih kod tersimpan atau pratetap lengkap masih memerlukan **Send to**. Menekan **Back**, menyimpan nama, atau bertukar panggilan tidak menghantar kod.
+
+**English**
+
+- Cardputer DTMF: finish a typed or edited code with **✔** or **Enter** to submit it once. This also applies to completing a node number in **ASL codes**. **Review DTMF** then offers **Resend to** for an intentional repeat.
+- Selecting a saved code or complete preset still requires **Send to**. Back, saving a name and a changed call do not transmit the code.
+
 ## 0.9.76-m9 (2026-12-17)
 
 **Bahasa Melayu**
