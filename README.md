@@ -24,21 +24,23 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.70-m9** (2026-12-16)
+**0.9.75-m9** (2026-12-17)
 
 **Bahasa Melayu**
 
-- Pada Cardputer ADV, tekan **A → Station location** untuk menyimpan, menyunting atau memadam lokasi tetap. Pilih **Send once** untuk menghantar sekali atau **Auto beacon: 30 min** untuk mengulang. Untuk berhenti, pilih **Location: beacon ON → Stop auto beacon**.
-- **APRS → Lokasi stesen** di WebUI dan menu peranti berkongsi satu lokasi yang kekal selepas mula semula. **Simpan lokasi** tidak menghantar apa-apa. Sesiapa yang mempunyai akses WebUI boleh membaca lokasi tersimpan. Penghantaran yang disahkan menjadikan lokasi awam. Ulangan berhenti apabila APRS terputus atau peranti dimulakan semula.
-- Di desktop, kad **Konsol** kini berada terus di bawah **Stesen** pada halaman **Sistem**. Susunan pada telefon kekal sama.
-- [Naik taraf melalui USB](https://murainet.github.io/#pasang) untuk mendapatkan aplikasi dan WebUI yang sepadan. Sandarkan tetapan dan simpan CSV RadioID dahulu. Jangan pilih **Erase** semasa naik taraf. Import semula kenalan selepas pemasangan.
+- Murai Digital untuk Cardputer ADV boleh menyemak versi melalui Wi-Fi atau hotspot telefon. Tekan **U** di skrin utama atau pilih **Settings → Kemas kini**. Semakan automatik tidak memasang apa-apa.
+- Jika ada versi baharu, pilih **Kemas kini** dengan kekunci **;** atau **.** dan tekan **Enter** pada Cardputer. **Nanti** ialah pilihan asal. Tamatkan panggilan dan putuskan pautan DMR/YSF sebelum memasang. Jangan matikan peranti semasa pemasangan.
+- Muat turun melalui HTTPS. Murai menyemak tandatangan digital, jenis peranti, nombor versi, saiz dan SHA-256. Kemas kini Internet menulis aplikasi sahaja, bukan WebUI, tetapan atau kenalan RadioID.
+- Versi lama perlu dinaik taraf sekali melalui [pemasang USB](https://murainet.github.io/#pasang) atau muat naik aplikasi secara manual jika WebUI sudah sepadan. [Panduan dan sandaran](https://murainet.github.io/cardputer.html#selenggara).
+- Paparan RX dan TX Murai Net kini meringkaskan destinasi dan tanda panggilan. Akses TX tertakluk kepada kebenaran pelayan.
 
 **English**
 
-- On the Cardputer ADV, press **A → Station location** to save, edit or delete a fixed position. Choose **Send once** or **Auto beacon: 30 min**. To stop, select **Location: beacon ON → Stop auto beacon**.
-- **APRS → Station location** in the WebUI and the device menu share one saved location across restarts. **Save location** does not transmit anything. Anyone with WebUI access can read the saved location. Confirming a transmission makes your location public. Repeating stops on APRS disconnect or restart.
-- On desktop, the **Console** card now sits directly below **Station** on the **System** page. The phone layout keeps its original order.
-- [Upgrade over USB](https://murainet.github.io/#pasang) to get the matching application and WebUI. Back up your settings and keep your RadioID CSV first. Leave **Erase** unchecked when upgrading. Reimport local contacts after installation.
+- Murai Digital for Cardputer ADV checks for updates over Wi-Fi or a phone hotspot. Press **U** on the home screen or select **Settings → Kemas kini**. Automatic checks never install an update.
+- Select **Kemas kini** with **;** or **.**, then press **Enter** on the device. **Nanti** (later) is the default. End calls and disconnect DMR/YSF links first. Keep the unit powered.
+- HTTPS downloads use signed metadata, board, version, length and SHA-256 checks. Only the app is written, not the WebUI, user settings or RadioID contacts.
+- Earlier builds require a one-time [USB upgrade](https://murainet.github.io/#pasang) or a manual app upload if the WebUI is compatible. [Upgrade and backup notes](https://murainet.github.io/cardputer.html#selenggara).
+- Shorter Murai Net RX/TX labels. Talk permissions remain under server control.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->

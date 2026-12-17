@@ -5,6 +5,24 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.75-m9 (2026-12-17)
+
+**Bahasa Melayu**
+
+- Murai Digital untuk Cardputer ADV boleh menyemak versi melalui Wi-Fi atau hotspot telefon. Tekan **U** di skrin utama atau pilih **Settings → Kemas kini**. Semakan automatik tidak memasang apa-apa.
+- Jika ada versi baharu, pilih **Kemas kini** dengan kekunci **;** atau **.** dan tekan **Enter** pada Cardputer. **Nanti** ialah pilihan asal. Tamatkan panggilan dan putuskan pautan DMR/YSF sebelum memasang. Jangan matikan peranti semasa pemasangan.
+- Muat turun melalui HTTPS. Murai menyemak tandatangan digital, jenis peranti, nombor versi, saiz dan SHA-256. Kemas kini Internet menulis aplikasi sahaja, bukan WebUI, tetapan atau kenalan RadioID.
+- Versi lama perlu dinaik taraf sekali melalui [pemasang USB](https://murainet.github.io/#pasang) atau muat naik aplikasi secara manual jika WebUI sudah sepadan. [Panduan dan sandaran](https://murainet.github.io/cardputer.html#selenggara).
+- Paparan RX dan TX Murai Net kini meringkaskan destinasi dan tanda panggilan. Akses TX tertakluk kepada kebenaran pelayan.
+
+**English**
+
+- Murai Digital for Cardputer ADV checks for updates over Wi-Fi or a phone hotspot. Press **U** on the home screen or select **Settings → Kemas kini**. Automatic checks never install an update.
+- Select **Kemas kini** with **;** or **.**, then press **Enter** on the device. **Nanti** (later) is the default. End calls and disconnect DMR/YSF links first. Keep the unit powered.
+- HTTPS downloads use signed metadata, board, version, length and SHA-256 checks. Only the app is written, not the WebUI, user settings or RadioID contacts.
+- Earlier builds require a one-time [USB upgrade](https://murainet.github.io/#pasang) or a manual app upload if the WebUI is compatible. [Upgrade and backup notes](https://murainet.github.io/cardputer.html#selenggara).
+- Shorter Murai Net RX/TX labels. Talk permissions remain under server control.
+
 ## 0.9.70-m9 (2026-12-16)
 
 **Bahasa Melayu**
