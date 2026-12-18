@@ -24,17 +24,19 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.77-m9** (2026-12-18)
+**0.9.78-m9** (2026-12-18)
 
 **Bahasa Melayu**
 
-- DTMF pada Cardputer: selepas menaip atau menyunting kod, tekan **✔** atau **Enter** untuk menghantarnya sekali. Ini juga terpakai apabila melengkapkan nombor nod dalam **ASL codes**. Skrin **Review DTMF** muncul selepas kod diterima untuk penghantaran. **Resend to** hanya untuk menghantar semula.
-- Memilih kod tersimpan atau pratetap lengkap masih memerlukan **Send to**. Menekan **Back**, menyimpan nama, atau bertukar panggilan tidak menghantar kod.
+- Murai Net G59383 kini **pemantau sahaja** bagi nod AllStarLink 59383. Kekunci **M** dalam G59383 tidak memancar. Pantau G59383 dari mana-mana kumpulan dan profil seperti biasa melalui **Groups → Monitor G59383** atau WebUI.
+- Pemilik nod boleh **Pautkan/Putuskan nod 59383** dan **Pautkan/Putuskan G1 ke 59383** daripada menu **Murai Net** pada profil Murai Net, atau butang pada kad Sambung pantas WebUI. Pelayan Pi hanya menerima arahan daripada peranti pemilik dan bermula tanpa pautan selepas dimulakan semula.
+- Apabila G1 dipautkan, semua pengguna G1 mendengar aktiviti nod 59383, dan TX di G1 oleh pengguna berlesen Murai turut dipancar ke RF nod 59383. Menu dan WebUI memaparkan amaran apabila pautan ini aktif.
 
 **English**
 
-- Cardputer DTMF: finish a typed or edited code with **✔** or **Enter** to submit it once. This also applies to completing a node number in **ASL codes**. **Review DTMF** then offers **Resend to** for an intentional repeat.
-- Selecting a saved code or complete preset still requires **Send to**. Back, saving a name and a changed call do not transmit the code.
+- Murai Net G59383 is now a **monitor only** for AllStarLink node 59383. **M** does not transmit in G59383. Monitor G59383 from any group and profile as before via **Groups → Monitor G59383** or the WebUI.
+- The node owner can **Link/Unlink node 59383** and **Link/Unlink G1 to 59383** from the **Murai Net** menu in a Murai Net profile, or from the WebUI Quick connect card. The Pi server accepts these commands from the owner device only and starts unlinked after a restart.
+- While G1 is linked, every G1 user hears node 59383 activity, and G1 speech from Murai-licensed users is also transmitted on node 59383 RF. The menu and WebUI show a warning while this link is active.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->
