@@ -5,6 +5,16 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.82-m9 (2026-12-18)
+
+**Bahasa Melayu**
+
+- Skrin RX nod 59383: nombor, tanda panggilan dan lokasi nod yang sedang bercakap kini dikemas kini sepanjang pancaran. Sebelum ini peranti hanya membaca maklumat pada paket pertama, ketika nod sumber biasanya belum dikenal pasti, lalu terus memaparkan 59383.
+
+**English**
+
+- Node 59383 RX screen: the number, callsign and location of the talking node now update during the transmission. Previously the device only read them from the first packet, before the source node was usually known, and kept showing 59383.
+
 ## 0.9.81-m9 (2026-12-18)
 
 **Bahasa Melayu**

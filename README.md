@@ -24,15 +24,15 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.81-m9** (2026-12-18)
+**0.9.82-m9** (2026-12-18)
 
 **Bahasa Melayu**
 
-- Skrin RX nod 59383: baris di bawah **RX G1 > nod** kini memaparkan tanda panggilan dan lokasi nod seperti senarai AllStarLink, contohnya **Parrot+ - Plano, TX**, bukan frekuensi.
+- Skrin RX nod 59383: nombor, tanda panggilan dan lokasi nod yang sedang bercakap kini dikemas kini sepanjang pancaran. Sebelum ini peranti hanya membaca maklumat pada paket pertama, ketika nod sumber biasanya belum dikenal pasti, lalu terus memaparkan 59383.
 
 **English**
 
-- Node 59383 RX screen: the line below **RX G1 > node** now shows the node callsign and location as listed by AllStarLink, for example **Parrot+ - Plano, TX**, instead of the frequency.
+- Node 59383 RX screen: the number, callsign and location of the talking node now update during the transmission. Previously the device only read them from the first packet, before the source node was usually known, and kept showing 59383.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->
