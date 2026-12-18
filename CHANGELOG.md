@@ -5,6 +5,16 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.86-m9 (2026-12-18)
+
+**Bahasa Melayu**
+
+- Skrin RX nod 59383: apabila stesen **EchoLink** yang terpaut ke nod bercakap (contohnya aplikasi EchoLink di telefon), skrin kini memaparkan **RX G1 > EL 453447** dan tanda panggilan EchoLink dengan label EchoLink, bukan nombor 3453447 tanpa nama. Memerlukan kemas kini pelayan Murai Net di Pi.
+
+**English**
+
+- Node 59383 RX screen: when a linked **EchoLink** station talks (for example the EchoLink phone app), the screen now shows **RX G1 > EL 453447** and the EchoLink callsign with an EchoLink label, instead of an unnamed 3453447. Needs the updated Murai Net server on the Pi.
+
 ## 0.9.85-m9 (2026-12-18)
 
 **Bahasa Melayu**
