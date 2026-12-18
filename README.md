@@ -24,15 +24,15 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.82-m9** (2026-12-18)
+**0.9.83-m9** (2026-12-18)
 
 **Bahasa Melayu**
 
-- Skrin RX nod 59383: nombor, tanda panggilan dan lokasi nod yang sedang bercakap kini dikemas kini sepanjang pancaran. Sebelum ini peranti hanya membaca maklumat pada paket pertama, ketika nod sumber biasanya belum dikenal pasti, lalu terus memaparkan 59383.
+- Profil AllStarLink: jika pendaftaran nod tertangguh lebih 10 saat kerana RAM tidak mencukupi, Murai Net di latar diputuskan seketika supaya nod dapat didaftarkan, kemudian disambung semula secara automatik (selepas pendaftaran berjaya atau 60 saat). Ini hanya berlaku ketika nod belum berdaftar atau pendaftaran hampir luput, tidak semasa RX/TX, tidak dalam profil Murai Net, dan paling kerap sekali setiap 10 minit.
 
 **English**
 
-- Node 59383 RX screen: the number, callsign and location of the talking node now update during the transmission. Previously the device only read them from the first packet, before the source node was usually known, and kept showing 59383.
+- AllStarLink profiles: if node registration has waited more than 10 seconds for memory, background Murai Net is disconnected briefly so the node can register, then reconnects automatically (after a successful registration or 60 seconds). This only happens while the node is unregistered or its registration is about to expire, never during RX/TX or in a Murai Net profile, and at most once every 10 minutes.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->

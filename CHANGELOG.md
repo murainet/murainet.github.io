@@ -5,6 +5,16 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.83-m9 (2026-12-18)
+
+**Bahasa Melayu**
+
+- Profil AllStarLink: jika pendaftaran nod tertangguh lebih 10 saat kerana RAM tidak mencukupi, Murai Net di latar diputuskan seketika supaya nod dapat didaftarkan, kemudian disambung semula secara automatik (selepas pendaftaran berjaya atau 60 saat). Ini hanya berlaku ketika nod belum berdaftar atau pendaftaran hampir luput, tidak semasa RX/TX, tidak dalam profil Murai Net, dan paling kerap sekali setiap 10 minit.
+
+**English**
+
+- AllStarLink profiles: if node registration has waited more than 10 seconds for memory, background Murai Net is disconnected briefly so the node can register, then reconnects automatically (after a successful registration or 60 seconds). This only happens while the node is unregistered or its registration is about to expire, never during RX/TX or in a Murai Net profile, and at most once every 10 minutes.
+
 ## 0.9.82-m9 (2026-12-18)
 
 **Bahasa Melayu**
