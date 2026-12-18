@@ -5,6 +5,16 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.81-m9 (2026-12-18)
+
+**Bahasa Melayu**
+
+- Skrin RX nod 59383: baris di bawah **RX G1 > nod** kini memaparkan tanda panggilan dan lokasi nod seperti senarai AllStarLink, contohnya **Parrot+ - Plano, TX**, bukan frekuensi.
+
+**English**
+
+- Node 59383 RX screen: the line below **RX G1 > node** now shows the node callsign and location as listed by AllStarLink, for example **Parrot+ - Plano, TX**, instead of the frequency.
+
 ## 0.9.80-m9 (2026-12-18)
 
 **Bahasa Melayu**
