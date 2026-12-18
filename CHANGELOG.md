@@ -5,6 +5,18 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.84-m9 (2026-12-18)
+
+**Bahasa Melayu**
+
+- Preset sambung pantas mengikut mod: **AllStarLink** – Parrot 55553, 9M4RBC Genting (673061), 9M2IBR Kuala Selangor (59383); **EchoLink** – \*ECHOTEST\*, 9M4GIR-L, 9M4GIR; **YSF** – Malaysia-Net; **DMR** – Parrot 9990. Peranti baharu menerimanya terus. Senarai yang masih mengandungi entri kilang lama sahaja dikemas kini sendiri; senarai yang pernah disunting tidak disentuh.
+- WebUI → Tetapan → **Senarai sambung pantas**: **Eksport** semua senarai (AllStarLink, EchoLink, DTMF, IAX2, kegemaran Murai Net, YSF, DMR) dalam satu fail, dan **Import** fail daripada pengguna lain. Import hanya menambah entri baharu; entri yang sudah ada diabaikan. Fail tidak mengandungi kata laluan, kunci lesen atau Wi-Fi. (Memerlukan WebUI baharu: pasang melalui Web Flasher.)
+
+**English**
+
+- Quick connect presets per mode: **AllStarLink** – Parrot 55553, 9M4RBC Genting (673061), 9M2IBR Kuala Selangor (59383); **EchoLink** – \*ECHOTEST\*, 9M4GIR-L, 9M4GIR; **YSF** – Malaysia-Net; **DMR** – Parrot 9990. New devices get them immediately. Lists that still hold only the old factory entry are updated; lists you edited are left alone.
+- WebUI → Settings → **Quick connect lists**: **Export** every list (AllStarLink, EchoLink, DTMF, IAX2, Murai Net favourites, YSF, DMR) to one file and **Import** a file from another user. Import only adds new entries; existing entries are skipped. The file contains no passwords, licence keys or Wi-Fi. (Needs the new WebUI: install with the Web Flasher.)
+
 ## 0.9.83-m9 (2026-12-18)
 
 **Bahasa Melayu**

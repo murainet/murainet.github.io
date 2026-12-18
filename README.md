@@ -24,15 +24,17 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.83-m9** (2026-12-18)
+**0.9.84-m9** (2026-12-18)
 
 **Bahasa Melayu**
 
-- Profil AllStarLink: jika pendaftaran nod tertangguh lebih 10 saat kerana RAM tidak mencukupi, Murai Net di latar diputuskan seketika supaya nod dapat didaftarkan, kemudian disambung semula secara automatik (selepas pendaftaran berjaya atau 60 saat). Ini hanya berlaku ketika nod belum berdaftar atau pendaftaran hampir luput, tidak semasa RX/TX, tidak dalam profil Murai Net, dan paling kerap sekali setiap 10 minit.
+- Preset sambung pantas mengikut mod: **AllStarLink** – Parrot 55553, 9M4RBC Genting (673061), 9M2IBR Kuala Selangor (59383); **EchoLink** – \*ECHOTEST\*, 9M4GIR-L, 9M4GIR; **YSF** – Malaysia-Net; **DMR** – Parrot 9990. Peranti baharu menerimanya terus. Senarai yang masih mengandungi entri kilang lama sahaja dikemas kini sendiri; senarai yang pernah disunting tidak disentuh.
+- WebUI → Tetapan → **Senarai sambung pantas**: **Eksport** semua senarai (AllStarLink, EchoLink, DTMF, IAX2, kegemaran Murai Net, YSF, DMR) dalam satu fail, dan **Import** fail daripada pengguna lain. Import hanya menambah entri baharu; entri yang sudah ada diabaikan. Fail tidak mengandungi kata laluan, kunci lesen atau Wi-Fi. (Memerlukan WebUI baharu: pasang melalui Web Flasher.)
 
 **English**
 
-- AllStarLink profiles: if node registration has waited more than 10 seconds for memory, background Murai Net is disconnected briefly so the node can register, then reconnects automatically (after a successful registration or 60 seconds). This only happens while the node is unregistered or its registration is about to expire, never during RX/TX or in a Murai Net profile, and at most once every 10 minutes.
+- Quick connect presets per mode: **AllStarLink** – Parrot 55553, 9M4RBC Genting (673061), 9M2IBR Kuala Selangor (59383); **EchoLink** – \*ECHOTEST\*, 9M4GIR-L, 9M4GIR; **YSF** – Malaysia-Net; **DMR** – Parrot 9990. New devices get them immediately. Lists that still hold only the old factory entry are updated; lists you edited are left alone.
+- WebUI → Settings → **Quick connect lists**: **Export** every list (AllStarLink, EchoLink, DTMF, IAX2, Murai Net favourites, YSF, DMR) to one file and **Import** a file from another user. Import only adds new entries; existing entries are skipped. The file contains no passwords, licence keys or Wi-Fi. (Needs the new WebUI: install with the Web Flasher.)
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->
