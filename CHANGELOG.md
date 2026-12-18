@@ -5,6 +5,18 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.80-m9 (2026-12-18)
+
+**Bahasa Melayu**
+
+- Skrin panggilan Murai Net: tanda panggilan dan nombor kumpulan dipaparkan dengan fon baharu **Saira Semi Condensed** (17 px) yang lebih kemas. Tanda panggilan yang terlalu panjang masih beralih ke fon kecil.
+- Audio nod AllStarLink 59383 (G1 dipautkan atau pantauan G59383): baris **RX G1 > 55553** memaparkan nombor nod yang sedang bercakap, dan baris di bawahnya memaparkan tanda panggilan serta nama nod tersebut. Maklumat ini memerlukan pelayan Murai Net yang dikemas kini; jika nod tidak diketahui, paparan kekal seperti biasa.
+
+**English**
+
+- Murai Net call screen: callsigns and group numbers use a new, cleaner **Saira Semi Condensed** font (17 px). Very long callsigns still fall back to the small font.
+- Audio from AllStarLink node 59383 (linked G1 or a G59383 monitor): the **RX G1 > 55553** line shows the node that is talking, with its callsign and node name on the line below. This needs an updated Murai Net server; if the node is unknown the screen stays as before.
+
 ## 0.9.79-m9 (2026-12-18)
 
 **Bahasa Melayu**
