@@ -5,6 +5,16 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.79-m9 (2026-12-18)
+
+**Bahasa Melayu**
+
+- Menu **Murai Net** pada Cardputer disusun semula: baris status di atas dan berwarna (hijau dalam talian, sian nod 59383 dipautkan, kuning amaran G1 ke RF, kelabu tidak dipautkan). Baris status tidak boleh dipilih; kursor terus ke pilihan seperti **Connect/Disconnect**, **Groups** dan kawalan Link/Unlink pemilik.
+
+**English**
+
+- The Cardputer **Murai Net** menu is reorganised: coloured status rows at the top (green online, cyan node 59383 linked, amber G1-to-RF warning, grey unlinked). Status rows cannot be selected; the cursor moves between actions such as **Connect/Disconnect**, **Groups** and the owner Link/Unlink controls.
+
 ## 0.9.78-m9 (2026-12-18)
 
 **Bahasa Melayu**
