@@ -5,6 +5,20 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.85-m9 (2026-12-18)
+
+**Bahasa Melayu**
+
+- **WebUI kini dikemas kini melalui OTA.** Tekan **U** → Kemas kini: fail WebUI yang berubah turut dimuat turun, disahkan dan dipasang. Hanya fail web diganti; jadual RadioID dan cache nama nod yang disimpan di peranti tidak dipadam. Jika firmware sudah terkini tetapi WebUI lebih baharu, skrin Kemas kini memaparkan **WebUI**. Jika muat turun WebUI gagal, firmware dan WebUI lama kekal.
+- **Tanda kemas kini kekal:** anak panah **↑** kuning di bar status sehingga versi baharu dipasang. Semakan automatik kini setiap 6 jam (sebelum ini sekali sehari).
+- Kemas kini daripada 0.9.84-m9 atau lebih lama hanya memasang firmware; WebUI melalui OTA bermula pada kemas kini selepas 0.9.85-m9.
+
+**English**
+
+- **The WebUI now updates over the air.** Press **U** → Update: changed WebUI files are downloaded, verified and installed too. Only web files are replaced; the RadioID table and node name cache on the device are kept. If the firmware is current but the WebUI is newer, the Update screen shows **WebUI**. If a WebUI download fails, the old firmware and WebUI stay.
+- **Persistent update mark:** an amber **↑** in the status bar until the new version is installed. Automatic checks now run every 6 hours (previously once a day).
+- Updating from 0.9.84-m9 or older installs the firmware only; WebUI updates over the air start with releases after 0.9.85-m9.
+
 ## 0.9.84-m9 (2026-12-18)
 
 **Bahasa Melayu**
