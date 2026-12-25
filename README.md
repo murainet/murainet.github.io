@@ -24,17 +24,19 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.87-m9** (2026-12-18)
+**0.9.88-m9** (2026-12-25)
 
 **Bahasa Melayu**
 
-- **Last heard Murai Net:** Murai Net (**C**) → **Last heard** menyenaraikan 10 stesen terakhir, termasuk pancaran anda sendiri. Satu baris setiap stesen; pancaran terbaharu menggantikan rekod lama stesen yang sama dan dipindahkan ke atas. Audio nod 59383 direkod mengikut nod sumber (contohnya 55553 atau EL 453447). Tekan **Enter** untuk butiran: kumpulan, nama/lokasi nod, masa, tempoh dan bilangan pancaran. **Clear list** untuk mengosongkan.
-- Senarai disimpan kekal dan kekal selepas peranti dimulakan semula. WebUI memaparkan senarai yang sama pada kad Sambung pantas Murai Net.
+- **Dua cara pemasangan:** pemasang web seperti biasa, atau satu fail `.bin` untuk **M5Launcher** (3.1.0 atau lebih baharu) yang dipasang dari kad SD. Cara M5Launcher masih percubaan.
+- Jika dipasang melalui M5Launcher, versi baharu Murai dipasang melalui Launcher. Murai masih memaklumkan versi baharu dan boleh mengemas kini WebUI sendiri, tetapi tidak menulis aplikasi supaya aplikasi lain dalam Launcher tidak rosak.
+- Tiada perubahan pada susun atur atau cara kemas kini bagi pemasangan web.
 
 **English**
 
-- **Murai Net Last heard:** Murai Net (**C**) → **Last heard** lists the last 10 stations, including your own transmissions. One row per station; the newest transmission replaces that station's older record and moves it to the top. Node 59383 audio is recorded by source node (for example 55553 or EL 453447). Press **Enter** for details: group, node name/location, time, duration and number of transmissions. **Clear list** empties it.
-- The list is saved and survives a restart. The WebUI shows the same list on the Murai Net Quick connect card.
+- **Two ways to install:** the web installer as before, or a single `.bin` file for **M5Launcher** (3.1.0 or newer) installed from an SD card. The M5Launcher method is still experimental.
+- When installed with M5Launcher, new Murai versions are installed from Launcher. Murai still announces new versions and can update its own WebUI, but it does not write the app, so other apps in Launcher are not damaged.
+- No change to the layout or update process for web installs.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->

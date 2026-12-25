@@ -5,6 +5,20 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.88-m9 (2026-12-25)
+
+**Bahasa Melayu**
+
+- **Dua cara pemasangan:** pemasang web seperti biasa, atau satu fail `.bin` untuk **M5Launcher** (3.1.0 atau lebih baharu) yang dipasang dari kad SD. Cara M5Launcher masih percubaan.
+- Jika dipasang melalui M5Launcher, versi baharu Murai dipasang melalui Launcher. Murai masih memaklumkan versi baharu dan boleh mengemas kini WebUI sendiri, tetapi tidak menulis aplikasi supaya aplikasi lain dalam Launcher tidak rosak.
+- Tiada perubahan pada susun atur atau cara kemas kini bagi pemasangan web.
+
+**English**
+
+- **Two ways to install:** the web installer as before, or a single `.bin` file for **M5Launcher** (3.1.0 or newer) installed from an SD card. The M5Launcher method is still experimental.
+- When installed with M5Launcher, new Murai versions are installed from Launcher. Murai still announces new versions and can update its own WebUI, but it does not write the app, so other apps in Launcher are not damaged.
+- No change to the layout or update process for web installs.
+
 ## 0.9.87-m9 (2026-12-18)
 
 **Bahasa Melayu**
