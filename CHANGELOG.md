@@ -5,6 +5,18 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.91-m9 (2026-12-26)
+
+**Bahasa Melayu**
+
+- **Kemas kini tidak lagi gagal kerana "RAM tidak cukup" apabila halaman web terbuka.** Log Konsol kini dihantar hanya kepada halaman **Sistem** yang sedang dibuka, secara berkelompok. Jika memori sempit seketika, semakan kemas kini menunggu sehingga 12 saat dan bukannya terus gagal.
+- Keluaran arahan panjang seperti `help` di Konsol web tidak lagi kehilangan baris.
+
+**English**
+
+- **Updates no longer fail with "RAM tidak cukup" (not enough RAM) while web pages are open.** Console logs are now sent only to an open **System** page, in batches. If memory is briefly short, an update check waits up to 12 seconds instead of failing at once.
+- Long command output such as `help` no longer loses lines in the web Console.
+
 ## 0.9.90-m9 (2026-12-26)
 
 **Bahasa Melayu**
