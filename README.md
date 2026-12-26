@@ -15,6 +15,7 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 - [xombe 0.1.0 — MIT licence and patent notice](https://github.com/x0rro/xombe#patent-note)
 - Laman / site: https://murainet.github.io/
 - Panduan Cardputer / Cardputer guide: https://murainet.github.io/cardputer.html
+- Manual pengguna / user manual (PDF, Bahasa Melayu): https://murainet.github.io/manual/Manual-Murai-Cardputer-ADV.pdf
 - Peranti yang disokong / supported devices: Murai Cardputer (M5Stack Cardputer ADV); Murai rev B akan datang / coming
 - Fail firmware / firmware files: `firmware/cardputer-adv/`
 - Catatan perubahan / changelog: [CHANGELOG.md](CHANGELOG.md)
