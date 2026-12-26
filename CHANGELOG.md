@@ -5,6 +5,16 @@ Murai firmware for the Murai Cardputer (M5Stack Cardputer ADV). Newest version f
 
 Pasang atau kemas kini / install or update: https://murainet.github.io/
 
+## 0.9.92-m9 (2026-12-26)
+
+**Bahasa Melayu**
+
+- **Papan markah Morse mingguan** di http://murainet.duckdns.org/#morse: kedudukan Race minggu ini di Kelab Morse (G73), bermula semula setiap Isnin. Nama anda hanya disenaraikan jika anda memilihnya: Murai Net → **Morse** → **Online: G73** → **Weekly board: on**. Untuk menyembunyikannya, matikan pilihan itu dan buka semula mana-mana bilik.
+
+**English**
+
+- **Weekly Morse leaderboard** at http://murainet.duckdns.org/#morse: this week's Race standings in Kelab Morse (G73), starting again every Monday. Your name is listed only if you choose it: Murai Net → **Morse** → **Online: G73** → **Weekly board: on**. To hide it, turn the option off and open any room again.
+
 ## 0.9.91-m9 (2026-12-26)
 
 **Bahasa Melayu**

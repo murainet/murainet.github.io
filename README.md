@@ -25,17 +25,15 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.91-m9** (2026-12-26)
+**0.9.92-m9** (2026-12-26)
 
 **Bahasa Melayu**
 
-- **Kemas kini tidak lagi gagal kerana "RAM tidak cukup" apabila halaman web terbuka.** Log Konsol kini dihantar hanya kepada halaman **Sistem** yang sedang dibuka, secara berkelompok. Jika memori sempit seketika, semakan kemas kini menunggu sehingga 12 saat dan bukannya terus gagal.
-- Keluaran arahan panjang seperti `help` di Konsol web tidak lagi kehilangan baris.
+- **Papan markah Morse mingguan** di http://murainet.duckdns.org/#morse: kedudukan Race minggu ini di Kelab Morse (G73), bermula semula setiap Isnin. Nama anda hanya disenaraikan jika anda memilihnya: Murai Net → **Morse** → **Online: G73** → **Weekly board: on**. Untuk menyembunyikannya, matikan pilihan itu dan buka semula mana-mana bilik.
 
 **English**
 
-- **Updates no longer fail with "RAM tidak cukup" (not enough RAM) while web pages are open.** Console logs are now sent only to an open **System** page, in batches. If memory is briefly short, an update check waits up to 12 seconds instead of failing at once.
-- Long command output such as `help` no longer loses lines in the web Console.
+- **Weekly Morse leaderboard** at http://murainet.duckdns.org/#morse: this week's Race standings in Kelab Morse (G73), starting again every Monday. Your name is listed only if you choose it: Murai Net → **Morse** → **Online: G73** → **Weekly board: on**. To hide it, turn the option off and open any room again.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->
