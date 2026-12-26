@@ -25,19 +25,23 @@ A guide and web installer for the Murai firmware: a handheld internet radio for 
 <!-- versi:mula (dijana oleh publish_site.py daripada CHANGELOG.md; jangan sunting di sini) -->
 ## Versi semasa / Current version
 
-**0.9.88-m9** (2026-12-25)
+**0.9.90-m9** (2026-12-26)
 
 **Bahasa Melayu**
 
-- **Dua cara pemasangan:** pemasang web seperti biasa, atau satu fail `.bin` untuk **M5Launcher** (3.1.0 atau lebih baharu) yang dipasang dari kad SD. Untuk kemas kini kemudian, pilih **Update** di Launcher, bukan **Install**.
-- Jika dipasang melalui M5Launcher, versi baharu Murai dipasang melalui Launcher. Murai masih memaklumkan versi baharu dan boleh mengemas kini WebUI sendiri, tetapi tidak menulis aplikasi supaya aplikasi lain dalam Launcher tidak rosak.
-- Tiada perubahan pada susun atur atau cara kemas kini bagi pemasangan web.
+- **Belajar dan main Morse:** pada profil Murai Net, tekan **C** → **Morse**. **Learn** mengajar 40 pelajaran (kaedah Koch) dan mengingati kemajuan anda. Permainan solo: **Letter chase**, **Call hunt** dan **Echo**. Semuanya percuma dan tidak memancar.
+- **Send practice:** hantar Morse dengan **Space** (kunci lurus) atau **F** dan **J** (titik dan garis). Skrin membandingkan irama anda dengan irama sebenar.
+- **Kelab Morse (G73):** kumpulan baharu Murai Net. **Race** (lumba meneka tanda panggilan), **Send & guess** (teka perkataan yang dihantar pemain lain) dan **CW chat**. Bermain dan meneka percuma; menghantar Morse atau suara memerlukan lesen peranti atau percubaan 10 minit. Semua pemain memerlukan versi ini.
+- **Paddle atau kunci luaran** pada port Grove, dalam skrin Morse sahaja: wayar putih (G1) = titik, kuning (G2) = garis, hitam = GND. **Jangan sambung wayar merah (5 V).** Sambungkan kunci mekanikal sahaja. Jenis kunci dikesan sendiri; tukar di Morse settings → **Grove key**.
+- Kemas kini melalui Wi-Fi (tekan **U**) atau Web Flasher tanpa memadam. Pada M5Launcher, pilih **Update**, bukan **Install**.
 
 **English**
 
-- **Two ways to install:** the web installer as before, or a single `.bin` file for **M5Launcher** (3.1.0 or newer) installed from an SD card. For later updates, choose **Update** in Launcher, not **Install**.
-- When installed with M5Launcher, new Murai versions are installed from Launcher. Murai still announces new versions and can update its own WebUI, but it does not write the app, so other apps in Launcher are not damaged.
-- No change to the layout or update process for web installs.
+- **Learn and play Morse:** in a Murai Net profile, press **C** → **Morse**. **Learn** teaches 40 lessons (Koch method) and remembers your progress. Solo games: **Letter chase**, **Call hunt** and **Echo**. All free, and nothing is transmitted.
+- **Send practice:** send Morse with **Space** (straight key) or **F** and **J** (dot and dash). The screen compares your rhythm with the ideal one.
+- **Kelab Morse (G73):** a new Murai Net group. **Race** (copy callsigns against others), **Send & guess** (guess the word another player sends) and **CW chat**. Playing and guessing are free; sending Morse or voice needs a device licence or the 10-minute trial. Every player needs this version.
+- **External paddle or key** on the Grove port, in the Morse screens only: white wire (G1) = dot, yellow (G2) = dash, black = GND. **Do not connect the red wire (5 V).** Connect a mechanical key only. The key type is detected automatically; change it in Morse settings → **Grove key**.
+- Update over Wi-Fi (press **U**) or with the Web Flasher without erasing. On M5Launcher, choose **Update**, not **Install**.
 
 Semua perubahan / all changes: [CHANGELOG.md](CHANGELOG.md)
 <!-- versi:tamat -->
